@@ -76,19 +76,29 @@
     border-left: 3px solid var(--gold);
     color: #efe6d2;
   }
+  .warn {
+    margin: 22px 0;
+    padding: 16px 20px;
+    background: rgba(217,184,106,.07);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--cyan);
+    font-size: 14px;
+    color: var(--ink);
+  }
   table {
     width: 100%;
     border-collapse: collapse;
     margin: 14px 0 8px;
-    font-size: 14px;
+    font-size: 13.5px;
   }
   th, td {
     border: 1px solid var(--line);
-    padding: 10px 12px;
+    padding: 9px 11px;
     text-align: left;
     vertical-align: top;
   }
   th { color: var(--gold); font-weight: 500; background: #1a160f; }
+  td small { color: var(--muted); }
   a { color: var(--cyan); text-decoration: none; border-bottom: 1px dotted #50848b; }
   a:hover { border-bottom-style: solid; }
   .en { color: var(--muted); font-family: Georgia, serif; }
@@ -105,7 +115,7 @@
     body { background: #fff; color: #111; }
     .wrap { max-width: none; padding: 0; }
     h1, h2, h3, .brand { color: #111; }
-    .meta, .notice, th, td { background: #f6f6f6; border-color: #ccc; }
+    .meta, .notice, .warn, th, td { background: #f6f6f6; border-color: #ccc; }
     a { color: #111; }
   }
 </style>
@@ -119,79 +129,182 @@
     <div class="meta">
       <span>開發者：<b>Edison Rayden</b></span>
       <span>套件：<b>com.edison.rayden.xingqionsanguo</b></span>
-      <span>生效日期：<b>2026-11-18</b></span>
-      <span>最後更新：<b>2026-11-18</b></span>
+      <span>生效日期：<b>2026-12-11</b></span>
+      <span>最後更新：<b>2026-12-11</b></span>
     </div>
   </header>
 
   <div class="notice">
-    本遊戲目前版本為離線單機遊戲，沒有帳號系統、廣告、分析工具、內購或連線功能。開發者不透過本遊戲收集、傳送或分享使用者的個人資料。
+    <b>重點摘要：</b>本遊戲可以<b>完全不登入</b>離線遊玩。當您遊玩時，遊戲會連線檢查版本；當您<b>主動選擇登入排行榜</b>時，才會使用 Google 帳號並上傳成績。本遊戲包含<b>第三方廣告（Google AdMob）</b>與<b>應用程式內購買（Google Play 帳單）</b>，兩者皆會蒐集或處理下列第 2 節所列的資料。我們不會蒐集您的通訊錄、相機、麥克風、精確位置或檔案。
   </div>
 
   <h2>1. 適用範圍</h2>
-  <p>本隱私權政策適用於 Android 遊戲《星穹三國：彈幕霸業》（套件名稱：<b>com.edison.rayden.xingqionsanguo</b>，以下稱「本遊戲」）。本政策說明本遊戲如何處理與玩家相關的資料。</p>
+  <p>本隱私權政策適用於 Android 遊戲《星穹三國：彈幕霸業》（套件名稱：<b>com.edison.rayden.xingqionsanguo</b>，以下稱「本遊戲」），以及由開發者提供之排行榜與版本檢查服務。本政策自 2026-12-11 起適用於含廣告與應用程式內購買的版本。</p>
+  <p>若您使用的是較舊、不含廣告與內購的版本，部分條款（第 4、5 節）不適用；惟第 2 節所述之版本檢查與選用排行榜功能，於該版本中同樣存在。</p>
 
-  <h2>2. 我們收集的資料</h2>
-  <p>目前版本的遊戲本體<b>不收集</b>下列資料：</p>
+  <h2>2. 我們蒐集哪些資料</h2>
+  <table>
+    <thead>
+      <tr><th style="width:24%">資料類型</th><th style="width:26%">內容</th><th style="width:22%">來源／時機</th><th style="width:28%">用途與對外提供</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Google 帳號資料</td>
+        <td>顯示名稱、電子郵件、頭像網址、Google 帳號識別碼</td>
+        <td>僅在您主動點選「使用 Google 登入」排行榜時，由 Google OAuth 提供</td>
+        <td>建立排行榜身分、顯示名稱與頭像。儲存於 Supabase 資料庫；<b>排行榜頁面會公開顯示您的顯示名稱、頭像與成績</b>，但<b>不會公開您的電子郵件</b>。</td>
+      </tr>
+      <tr>
+        <td>遊戲成績</td>
+        <td>分數、關卡、最高連段、使用角色、提交時間</td>
+        <td>您完成一局並登入後提交</td>
+        <td>排行榜排名與顯示。其他玩家可看到上述成績。</td>
+      </tr>
+      <tr>
+        <td>廣告識別碼與裝置資訊</td>
+        <td>Android 廣告 ID（AD_ID）、應用程式集 ID、裝置型號、作業系統版本、語言與螢幕資訊、IP 位址</td>
+        <td>由 Google Mobile Ads（AdMob）SDK 自動蒐集</td>
+        <td>顯示與衡量廣告、控制顯示頻率、偵測無效流量與詐欺、計費。提供給 Google 及其廣告合作夥伴。</td>
+      </tr>
+      <tr>
+        <td>概略位置</td>
+        <td>由 IP 位址推估的國家／城市層級位置（非 GPS 精確位置）</td>
+        <td>由 AdMob SDK 蒐集</td>
+        <td>廣告地區投放與法規遵循（例如 EEA/UK 的同意流程）。</td>
+      </tr>
+      <tr>
+        <td>廣告互動</td>
+        <td>廣告曝光、點擊、觀看完成等事件</td>
+        <td>由 AdMob SDK 蒐集</td>
+        <td>廣告成效衡量與防詐欺。</td>
+      </tr>
+      <tr>
+        <td>購買記錄</td>
+        <td>商品識別碼、交易識別碼、購買憑證（purchase token）、購買時間、退款狀態</td>
+        <td>您完成應用程式內購買時，由 Google Play 帳單系統產生</td>
+        <td>驗證交易、發放內容、處理補發與退款爭議。開發者<b>不會</b>取得您的信用卡號或完整付款資訊。</td>
+      </tr>
+      <tr>
+        <td>本機資料</td>
+        <td>遊戲設定（音量、畫質、語言、震動）、關卡進度、解鎖狀態、本機最高分、登入憑證</td>
+        <td>您遊玩時儲存在裝置上</td>
+        <td>提供遊戲功能。除成績外不會自動上傳。</td>
+      </tr>
+      <tr>
+        <td>連線紀錄</td>
+        <td>IP 位址、HTTP 標頭、請求時間</td>
+        <td>版本檢查與排行榜連線時，由 GitHub、jsDelivr、Supabase 等主機自動記錄</td>
+        <td>服務運作、流量分析與安全防護。由各服務商依其自身隱私權政策處理。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><b>我們不會蒐集：</b>通訊錄、簡訊、通話紀錄、相片、麥克風、相機、檔案、精確 GPS 位置、健康或生物特徵資料、金融帳戶號碼。</p>
+
+  <h2>3. 我們如何使用資料</h2>
   <ul>
-    <li>姓名、電子郵件、電話號碼、地址或任何帳號識別資料。</li>
-    <li>精確或概略位置。</li>
-    <li>聯絡人、簡訊、通話紀錄、相片、麥克風、相機或檔案。</li>
-    <li>廣告識別碼、裝置指紋或跨應用程式追蹤資料。</li>
-    <li>遊戲外的瀏覽紀錄或行為分析資料。</li>
+    <li>提供遊戲本體、儲存進度與設定。</li>
+    <li>檢查版本並提示更新（避免舊版發生已知問題）。</li>
+    <li>在您選擇登入時，建立並顯示排行榜成績。</li>
+    <li>顯示廣告並計算廣告收益。</li>
+    <li>完成應用程式內購買、發放商品、處理退款與客服問題。</li>
+    <li>偵測異常、防止作弊與維護服務安全。</li>
   </ul>
-  <p>本遊戲沒有要求使用者註冊、登入或連線至開發者伺服器，也沒有植入廣告、分析、當機回報或第三方追蹤 SDK。</p>
+  <p>我們<b>不會</b>出售您的個人資料，也不會將您的電子郵件用於廣告投放或提供給廣告商。</p>
 
-  <h2>3. 儲存在裝置上的資料</h2>
-  <p>為了提供遊戲功能，本遊戲會在您的裝置本機儲存以下資料：</p>
+  <h2>4. 廣告（Google AdMob）</h2>
+  <p>本遊戲使用 Google AdMob（Google Mobile Ads SDK）顯示廣告，可能包含橫幅、插頁、獎勵式與開屏廣告。AdMob 會依第 2 節所述蒐集廣告識別碼、裝置資訊、概略位置與廣告互動資料。</p>
+  <h3>個人化廣告與同意</h3>
   <ul>
-    <li>遊戲設定（音量、畫質、語言、震動、全螢幕等）。</li>
-    <li>本機最高分、關卡進度、解鎖狀態與遊玩統計。</li>
+    <li>在歐洲經濟區（EEA）、英國與瑞士，本遊戲會在顯示個人化廣告前，透過 Google 使用者訊息平台（UMP）取得您的同意；您可以拒絕個人化廣告，遊戲功能不受影響。</li>
+    <li>在其他地區，您可隨時在 Android 裝置的 <b>設定 → Google → 廣告</b> 中重設或刪除廣告 ID，並關閉個人化廣告。</li>
+    <li>本遊戲不會向未滿 13 歲（或您所在地法定年齡）的兒童投放個人化廣告。</li>
   </ul>
-  <p>上述資料只存在您的裝置上，不會自動上傳給開發者。解除安裝本遊戲，或清除 Android 應用程式資料，即可刪除這些本機資料。</p>
+  <h3>獎勵式廣告</h3>
+  <p>獎勵式廣告只會在您<b>主動點選</b>觀看時播放，播放完成後發放對應獎勵；不觀看不會影響正常遊戲進行。</p>
+  <h3>移除廣告</h3>
+  <p>若您購買「移除廣告」商品，本遊戲將不再顯示自動播放的橫幅與插頁廣告；獎勵式廣告仍可能以您主動選擇觀看的方式提供，以換取遊戲內獎勵。</p>
 
-  <h2>4. 裝置權限</h2>
-  <p>本遊戲使用圖形與音效播放所需的基本 Android 功能。目前版本<b>不要求</b>網際網路、位置、相機、麥克風、聯絡人、儲存空間或通知等敏感權限。</p>
-
-  <h2>5. 第三方服務</h2>
-  <p>本遊戲本身不整合第三方廣告、分析或社群服務。若您透過 Google Play 商店安裝或更新本遊戲，Google 可能依其自身隱私權政策處理商店交易、安裝紀錄或裝置層級的資訊；該等處理不由開發者控制，也不代表開發者取得您的個人資料。</p>
-  <p>Google 隱私權政策：<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
-
-  <h2>6. 兒童隱私</h2>
-  <p>本遊戲並非以 13 歲以下兒童為主要對象，也不會刻意收集兒童的個人資料。由於本遊戲目前不收集任何個人資料，家長或監護人無須為本遊戲另行建立或刪除兒童資料。若您認為本遊戲有涉及兒童資料的情況，請透過下方聯絡方式與我們聯繫。</p>
-
-  <h2>7. 資料安全與保存</h2>
-  <p>本遊戲沒有開發者端資料庫，也沒有將遊戲紀錄傳送至雲端。裝置上的本機資料由 Android 系統的應用程式沙箱保護。保存期限取決於您是否保留本遊戲；解除安裝後，本機資料會由系統移除。</p>
-
-  <h2>8. 您的選擇與資料刪除</h2>
+  <h2>5. 應用程式內購買（Google Play 帳單）</h2>
+  <p>本遊戲的付費商品（例如寶石、角色、造型、移除廣告或訂閱）一律透過 <b>Google Play 帳單系統</b> 交易。您的付款方式、帳單地址與信用卡資料由 Google 直接處理，開發者不會接觸也不會儲存。</p>
   <ul>
-    <li>您可以在遊戲內變更或重設部分設定。</li>
-    <li>您可以透過 Android 設定 → 應用程式 → 本遊戲 → 儲存空間 → 清除資料，刪除本機進度與設定。</li>
-    <li>解除安裝本遊戲會移除本機資料。</li>
-    <li>由於開發者不持有您的個人資料，沒有遠端帳號資料可供刪除。</li>
+    <li>開發者僅取得商品識別碼、交易識別碼與購買憑證，用於驗證交易與發放商品。</li>
+    <li>消耗型商品（例如寶石）在發放後會標記為已消耗；非消耗型商品（例如移除廣告、解鎖角色）可透過「恢復購買」重新取得。</li>
+    <li>退款、取消與爭議處理依 <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play 退款政策</a> 辦理；退款成立後，對應的遊戲內容可能會被收回。</li>
+    <li>若本遊戲提供付費隨機抽取商品（例如招募武將），各品項與稀有度的機率會在購買前於遊戲內公開。</li>
   </ul>
 
-  <h2>9. 政策變更</h2>
-  <p>若未來版本新增連線、帳號、廣告、分析、內購或其他資料處理功能，我們會同步更新本政策，並在遊戲或商店頁面公告。重大變更會在生效前以合理方式通知。</p>
+  <h2>6. 儲存在裝置上的資料</h2>
+  <p>遊戲設定、關卡進度、解鎖狀態、本機最高分與登入憑證儲存在您裝置的應用程式私人空間。解除安裝本遊戲或於 Android 設定清除應用程式資料，即可刪除這些本機資料。</p>
 
-  <h2>10. 聯絡方式</h2>
-  <p>如對本隱私權政策或資料處理有任何問題，請聯絡：</p>
+  <h2>7. 裝置權限</h2>
+  <p>本遊戲使用下列 Android 權限：</p>
+  <ul>
+    <li><b>INTERNET</b>：版本檢查、Google 登入、排行榜與廣告載入。</li>
+    <li><b>com.google.android.gms.permission.AD_ID</b>：由 AdMob SDK 用於廣告識別碼。</li>
+  </ul>
+  <p>本遊戲<b>不要求</b>位置、相機、麥克風、聯絡人、儲存空間、通知或電話等敏感權限。</p>
+
+  <h2>8. 第三方服務</h2>
+  <table>
+    <thead><tr><th style="width:30%">服務</th><th style="width:32%">用途</th><th style="width:38%">隱私權政策</th></tr></thead>
+    <tbody>
+      <tr><td>Google Play 服務／Google Mobile Ads（AdMob）</td><td>廣告投放與衡量</td><td><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a></td></tr>
+      <tr><td>Google 登入（OAuth）</td><td>排行榜身分驗證</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+      <tr><td>Google Play 帳單</td><td>應用程式內購買</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+      <tr><td>Supabase</td><td>排行榜資料庫與登入工作階段</td><td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></td></tr>
+      <tr><td>GitHub／jsDelivr</td><td>版本檢查（讀取 version.json）</td><td><a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub 隱私權聲明</a></td></tr>
+    </tbody>
+  </table>
+  <p>上述服務商可能在其所在國家（例如美國）處理資料，並依其自身政策保存連線紀錄。</p>
+
+  <h2>9. 兒童與青少年</h2>
+  <p>本遊戲並非以未滿 13 歲兒童為主要對象，也不會刻意蒐集兒童的個人資料。我們不會向兒童投放個人化廣告，兒童亦不應在家長未同意的情況下進行應用程式內購買。家長或監護人如發現兒童提供了個人資料，請透過第 13 節聯絡我們，我們會盡快刪除。</p>
+
+  <h2>10. 資料安全與保存</h2>
+  <ul>
+    <li>所有連線均使用 HTTPS 加密傳輸。</li>
+    <li>排行榜資料存放於 Supabase，並以存取控制限制僅能由本遊戲與開發者管理介面存取。</li>
+    <li>排行榜資料保存至您要求刪除為止；本機資料保存至您解除安裝或清除資料為止。</li>
+    <li>廣告與購買相關資料的保存期間由 Google 依其政策決定。</li>
+  </ul>
+  <p>惟任何網路傳輸與儲存皆無法保證百分之百安全，我們會在合理範圍內採取業界慣行的保護措施。</p>
+
+  <h2>11. 您的權利與選擇</h2>
+  <ul>
+    <li><b>不登入</b>：您可完全不使用 Google 登入，遊戲進度仍會保存在本機。</li>
+    <li><b>登出</b>：在遊戲內登出即會刪除裝置上的登入憑證。</li>
+    <li><b>刪除排行榜資料</b>：請以來信提出，我們會在 30 日內刪除您的帳號連結、顯示名稱、頭像與成績。</li>
+    <li><b>查詢或更正</b>：您可要求查詢我們持有的排行榜資料並更正不正確的內容。</li>
+    <li><b>廣告</b>：可於 Android 設定重設或刪除廣告 ID、關閉個人化廣告。</li>
+    <li><b>本機資料</b>：於 Android 設定 → 應用程式 → 本遊戲 → 儲存空間 → 清除資料，或解除安裝。</li>
+    <li><b>購買紀錄</b>：由 Google Play 保存，您可在 Google 帳戶的「付款與訂閱」中查看。</li>
+  </ul>
+
+  <h2>12. 政策變更</h2>
+  <p>若本遊戲新增功能（例如雲端存檔、分析工具、新的廣告聯播網或其他付費方式）而影響資料處理方式，我們會更新本政策並修改上方「最後更新」日期。重大變更會在生效前於遊戲內或商店頁面公告。</p>
+
+  <h2>13. 聯絡方式</h2>
+  <p>如對本隱私權政策、資料處理或刪除請求有任何問題，請聯絡：</p>
   <p>開發者：Edison Rayden<br>
-  電子郵件：azsx19861202@gmail.com</p>
+  電子郵件：<a href="mailto:azsx19861202@gmail.com">azsx19861202@gmail.com</a></p>
+  <p>我們會在收到請求後 30 日內回覆。</p>
 
   <hr style="border:0;border-top:1px solid var(--line);margin:44px 0;">
 
   <div class="en">
     <h2>English Summary</h2>
-    <p><b>Starfield Barrage: Three Kingdoms</b> (package <b>com.edison.rayden.xingqionsanguo</b>) is an offline single-player game. The current version does not collect, transmit or share personal data, and does not include accounts, ads, analytics, crash-reporting SDKs or in-app purchases.</p>
-    <p>Game settings, high scores and progress are stored locally on your device. Uninstalling the game or clearing its app data removes this local information. The game does not request sensitive permissions such as location, camera, microphone, contacts or network access.</p>
-    <p>Google Play may process store-related information under Google's own privacy policy. The developer does not receive personal data from the game.</p>
-    <p>Contact: Edison Rayden · azsx19861202@gmail.com</p>
+    <p><b>Starfield Barrage: Three Kingdoms</b> (package <b>com.edison.rayden.xingqionsanguo</b>) is playable offline without an account. On every launch the game fetches a small <code>version.json</code> file from GitHub/jsDelivr to check for updates; this request exposes your IP address and basic device information to those hosts.</p>
+    <p>If you choose to sign in with Google, we receive your display name, email address, avatar URL and Google account ID, and store them with your scores in Supabase to run the leaderboard. Your display name, avatar and scores are shown publicly on the leaderboard; your email address is never shown.</p>
+    <p>The game displays ads through Google AdMob, which collects your Android advertising ID, app set ID, device information, IP-derived approximate location and ad interaction data, and shares it with Google and its ad partners. In the EEA, UK and Switzerland, personalised ads require your consent, which you can decline without losing access to the game. You can reset or delete your advertising ID in Android Settings → Google → Ads.</p>
+    <p>In-app purchases are processed by Google Play Billing. We never receive your card details; we only receive the product ID, transaction ID and purchase token needed to verify the purchase and deliver the item. Refunds follow Google Play policy. Drop rates for any paid randomised item are disclosed in-game before purchase.</p>
+    <p>We do not collect contacts, messages, photos, camera, microphone, precise location, health data or files. We do not sell personal data.</p>
+    <p>You may play without signing in, sign out at any time, request deletion of your leaderboard data (we respond within 30 days) at <a href="mailto:azsx19861202@gmail.com">azsx19861202@gmail.com</a>, and clear local data by uninstalling the game or clearing its app data.</p>
   </div>
 
   <footer>
     © 2026 Edison Rayden. 《星穹三國：彈幕霸業》／Starfield Barrage: Three Kingdoms.<br>
-    本頁為本遊戲目前版本的隱私權政策。聯絡信箱：azsx19861202@gmail.com。
+    本頁為本遊戲現行版本的隱私權政策。聯絡信箱：azsx19861202@gmail.com。
   </footer>
 </div>
 </body>
