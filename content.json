@@ -1,1 +1,5048 @@
-PLACEHOLDER
+{
+	"bosses": {
+		"ark": {
+			"final_moves": true,
+			"kind": "ark",
+			"name_key": "boss.ark.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 990.3,
+					"move": "hover",
+					"name_key": "boss.ark.phase1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 600.0
+				}
+			],
+			"quote_key": "boss.ark.quote",
+			"title_key": "boss.ark.title"
+		},
+		"cao_boss": {
+			"final_moves": true,
+			"kind": "cao_boss",
+			"name_key": "boss.cao_boss.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 1594.8,
+					"move": "hover",
+					"name_key": "boss.cao_boss.p1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 618.0
+				},
+				{
+					"emitters": [],
+					"hp": 1754.3,
+					"move": "hover",
+					"name_key": "boss.cao_boss.p2",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 618.0
+				},
+				{
+					"emitters": [],
+					"hp": 1929.7,
+					"move": "hover",
+					"name_key": "boss.cao_boss.p3",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 618.0
+				}
+			],
+			"quote_key": "boss.cao_boss.quote",
+			"title_key": "boss.cao_boss.title"
+		},
+		"chun": {
+			"final_moves": true,
+			"kind": "chun",
+			"name_key": "boss.chun.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 900.2,
+					"move": "hover",
+					"name_key": "boss.chun.phase1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 600.0
+				}
+			],
+			"quote_key": "boss.chun.quote",
+			"title_key": "boss.chun.title"
+		},
+		"lu_xun_boss": {
+			"final_moves": true,
+			"kind": "lu_xun_boss",
+			"name_key": "boss.lu_xun_boss.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 1198.2,
+					"move": "hover",
+					"name_key": "boss.lu_xun_boss.p1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 618.0
+				}
+			],
+			"quote_key": "boss.lu_xun_boss.quote",
+			"title_key": "boss.lu_xun_boss.title"
+		},
+		"lubu": {
+			"final_moves": true,
+			"kind": "lubu",
+			"name_key": "boss.lubu.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 744.0,
+					"move": "sway",
+					"name_key": "boss.lubu.phase1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 600.0
+				}
+			],
+			"quote_key": "boss.lubu.quote",
+			"title_key": "boss.lubu.title"
+		},
+		"sima_boss": {
+			"final_moves": true,
+			"kind": "sima_boss",
+			"name_key": "boss.sima_boss.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 1449.8,
+					"move": "hover",
+					"name_key": "boss.sima_boss.p1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 618.0
+				}
+			],
+			"quote_key": "boss.sima_boss.quote",
+			"title_key": "boss.sima_boss.title"
+		},
+		"sun_quan_boss": {
+			"final_moves": true,
+			"kind": "sun_quan_boss",
+			"name_key": "boss.sun_quan_boss.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 1318.0,
+					"move": "hover",
+					"name_key": "boss.sun_quan_boss.p1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 618.0
+				}
+			],
+			"quote_key": "boss.sun_quan_boss.quote",
+			"title_key": "boss.sun_quan_boss.title"
+		},
+		"yuan_shao": {
+			"final_moves": true,
+			"kind": "yuan_shao",
+			"name_key": "boss.yuan_shao.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 818.4,
+					"move": "hover",
+					"name_key": "boss.yuan_shao.p1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 618.0
+				}
+			],
+			"quote_key": "boss.yuan_shao.quote",
+			"title_key": "boss.yuan_shao.title"
+		},
+		"zhang_liao_boss": {
+			"final_moves": true,
+			"kind": "zhang_liao_boss",
+			"name_key": "boss.zhang_liao_boss.name",
+			"phases": [
+				{
+					"emitters": [],
+					"hp": 1089.3,
+					"move": "hover",
+					"name_key": "boss.zhang_liao_boss.p1",
+					"rage": 1.0,
+					"rage_at": 0.0,
+					"time": 618.0
+				}
+			],
+			"quote_key": "boss.zhang_liao_boss.quote",
+			"title_key": "boss.zhang_liao_boss.title"
+		}
+	},
+	"enemy_types": {
+		"elite_types": {
+			"elite_01": {
+				"blast": 2,
+				"color": "#b26bff",
+				"energy": 3,
+				"hp": 560.0,
+				"radius": 36.0,
+				"score": 15000,
+				"shards": 28,
+				"size": 1.0,
+				"sprite": "elite_01"
+			},
+			"elite_02": {
+				"blast": 2,
+				"color": "#7ad1ff",
+				"energy": 3,
+				"hp": 540.0,
+				"radius": 36.0,
+				"score": 15400,
+				"shards": 28,
+				"size": 1.0,
+				"sprite": "elite_02"
+			},
+			"elite_03": {
+				"blast": 2,
+				"color": "#ffb84d",
+				"energy": 3,
+				"hp": 690.0,
+				"radius": 38.0,
+				"score": 16800,
+				"shards": 30,
+				"size": 1.0,
+				"sprite": "elite_03"
+			},
+			"elite_04": {
+				"blast": 2,
+				"color": "#c28cff",
+				"energy": 3,
+				"hp": 520.0,
+				"radius": 36.0,
+				"score": 15800,
+				"shards": 28,
+				"size": 1.0,
+				"sprite": "elite_04"
+			},
+			"elite_05": {
+				"blast": 2,
+				"color": "#a870ff",
+				"energy": 3,
+				"hp": 600.0,
+				"radius": 37.0,
+				"score": 16200,
+				"shards": 30,
+				"size": 1.0,
+				"sprite": "elite_05"
+			},
+			"elite_06": {
+				"blast": 2,
+				"color": "#57b8ff",
+				"energy": 3,
+				"hp": 720.0,
+				"radius": 38.0,
+				"score": 17000,
+				"shards": 32,
+				"size": 1.0,
+				"sprite": "elite_06"
+			},
+			"elite_07": {
+				"blast": 2,
+				"color": "#d161ff",
+				"energy": 3,
+				"hp": 580.0,
+				"radius": 37.0,
+				"score": 16000,
+				"shards": 29,
+				"size": 1.0,
+				"sprite": "elite_07"
+			},
+			"elite_08": {
+				"blast": 2,
+				"color": "#4dff9e",
+				"energy": 3,
+				"hp": 640.0,
+				"radius": 37.0,
+				"score": 16400,
+				"shards": 30,
+				"size": 1.0,
+				"sprite": "elite_08"
+			},
+			"elite_09": {
+				"blast": 2,
+				"color": "#61ff8f",
+				"energy": 3,
+				"hp": 590.0,
+				"radius": 37.0,
+				"score": 16200,
+				"shards": 29,
+				"size": 1.0,
+				"sprite": "elite_09"
+			},
+			"elite_10": {
+				"blast": 2,
+				"color": "#ff9e3d",
+				"energy": 3,
+				"hp": 550.0,
+				"radius": 36.0,
+				"score": 15600,
+				"shards": 28,
+				"size": 1.0,
+				"sprite": "elite_10"
+			},
+			"elite_11": {
+				"blast": 2,
+				"color": "#ff523d",
+				"energy": 3,
+				"hp": 620.0,
+				"radius": 37.0,
+				"score": 16600,
+				"shards": 30,
+				"size": 1.0,
+				"sprite": "elite_11"
+			},
+			"elite_12": {
+				"blast": 2,
+				"color": "#e54d6b",
+				"energy": 3,
+				"hp": 570.0,
+				"radius": 36.0,
+				"score": 15800,
+				"shards": 29,
+				"size": 1.0,
+				"sprite": "elite_12"
+			},
+			"elite_13": {
+				"blast": 2,
+				"color": "#7a94ff",
+				"energy": 3,
+				"hp": 530.0,
+				"radius": 36.0,
+				"score": 15600,
+				"shards": 28,
+				"size": 1.0,
+				"sprite": "elite_13"
+			},
+			"elite_14": {
+				"blast": 2,
+				"color": "#ff6647",
+				"energy": 3,
+				"hp": 610.0,
+				"radius": 37.0,
+				"score": 16400,
+				"shards": 30,
+				"size": 1.0,
+				"sprite": "elite_14"
+			},
+			"elite_15": {
+				"blast": 2,
+				"color": "#ff8f3d",
+				"energy": 3,
+				"hp": 630.0,
+				"radius": 37.0,
+				"score": 16600,
+				"shards": 30,
+				"size": 1.0,
+				"sprite": "elite_15"
+			},
+			"elite_16": {
+				"blast": 2,
+				"color": "#bd75ff",
+				"energy": 3,
+				"hp": 600.0,
+				"radius": 37.0,
+				"score": 16200,
+				"shards": 30,
+				"size": 1.0,
+				"sprite": "elite_16"
+			},
+			"elite_17": {
+				"blast": 2,
+				"color": "#b266ff",
+				"energy": 3,
+				"hp": 660.0,
+				"radius": 38.0,
+				"score": 17000,
+				"shards": 31,
+				"size": 1.0,
+				"sprite": "elite_17"
+			},
+			"elite_tiger": {
+				"blast": 2,
+				"color": "#ffa847",
+				"energy": 3,
+				"hp": 700.0,
+				"radius": 38.0,
+				"score": 17200,
+				"shards": 32,
+				"size": 1.0,
+				"sprite": "elite_tiger"
+			}
+		},
+		"hp_scale": 0.666666666666667,
+		"types": {
+			"bomber": {
+				"blast": 1,
+				"color": "#ff8533",
+				"energy": 1,
+				"hp": 78.0,
+				"radius": 20.0,
+				"score": 3100,
+				"shards": 9,
+				"size": 1.0,
+				"sprite": "bomber"
+			},
+			"carrier": {
+				"blast": 2,
+				"color": "#6bdbff",
+				"energy": 3,
+				"hp": 620.0,
+				"radius": 38.0,
+				"score": 22000,
+				"shards": 30,
+				"size": 1.0,
+				"sprite": "carrier"
+			},
+			"drone": {
+				"blast": 0,
+				"color": "#ff5ca8",
+				"energy": 0,
+				"hp": 5.0,
+				"radius": 11.0,
+				"score": 320,
+				"shards": 2,
+				"size": 1.0,
+				"sprite": "drone"
+			},
+			"elite_shu": {
+				"blast": 2,
+				"color": "#5cf0c7",
+				"energy": 3,
+				"hp": 460.0,
+				"radius": 29.0,
+				"score": 11000,
+				"shards": 22,
+				"size": 1.0,
+				"sprite": "elite_shu"
+			},
+			"elite_wei": {
+				"blast": 2,
+				"color": "#b875ff",
+				"energy": 3,
+				"hp": 580.0,
+				"radius": 31.0,
+				"score": 13500,
+				"shards": 26,
+				"size": 1.0,
+				"sprite": "elite_wei"
+			},
+			"elite_wu": {
+				"blast": 2,
+				"color": "#ff613d",
+				"energy": 3,
+				"hp": 520.0,
+				"radius": 30.0,
+				"score": 12500,
+				"shards": 24,
+				"size": 1.0,
+				"sprite": "elite_wu"
+			},
+			"frigate": {
+				"blast": 1,
+				"color": "#b87aff",
+				"energy": 1,
+				"hp": 92.0,
+				"radius": 24.0,
+				"score": 4200,
+				"shards": 12,
+				"size": 1.0,
+				"sprite": "frigate"
+			},
+			"lancer": {
+				"blast": 0,
+				"color": "#ff9438",
+				"energy": 0,
+				"hp": 14.0,
+				"radius": 13.0,
+				"score": 780,
+				"shards": 3,
+				"size": 1.0,
+				"sprite": "lancer"
+			},
+			"mine": {
+				"blast": 1,
+				"color": "#ffc747",
+				"energy": 0,
+				"hp": 12.0,
+				"radius": 13.0,
+				"score": 720,
+				"shards": 3,
+				"size": 1.0,
+				"sprite": "mine"
+			},
+			"shield": {
+				"blast": 1,
+				"color": "#579eff",
+				"energy": 1,
+				"hp": 96.0,
+				"radius": 23.0,
+				"score": 3600,
+				"shards": 10,
+				"size": 1.0,
+				"sprite": "shield"
+			},
+			"sniper": {
+				"blast": 0,
+				"color": "#6bf0ff",
+				"energy": 1,
+				"hp": 22.0,
+				"radius": 12.0,
+				"score": 1400,
+				"shards": 4,
+				"size": 1.0,
+				"sprite": "sniper"
+			},
+			"swarm": {
+				"blast": 0,
+				"color": "#ff75b2",
+				"energy": 0,
+				"hp": 3.5,
+				"radius": 7.0,
+				"score": 220,
+				"shards": 1,
+				"size": 1.0,
+				"sprite": "swarm"
+			},
+			"turret": {
+				"blast": 1,
+				"color": "#b875ff",
+				"energy": 2,
+				"hp": 135.0,
+				"radius": 25.0,
+				"score": 4800,
+				"shards": 12,
+				"size": 1.0,
+				"sprite": "turret"
+			}
+		}
+	},
+	"game_version": "9.53",
+	"note": "遠端內容包：關卡波次／敵人數值／Boss 血量／掉落與難度係數。由 tools/dump_content.gd 產生，可直接手改數字。",
+	"rev": 2026121202,
+	"schema": 1,
+	"stages": [
+		{
+			"accent": "#6bb8ff",
+			"boss": "lubu",
+			"bullet_color": "gold",
+			"bullet_shape": "arrow",
+			"deep": "#080f2e",
+			"id": "hulao",
+			"name": "campaign.hulao.name",
+			"sub": "campaign.hulao.subtitle",
+			"troop": "lubu",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"count": 5,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 1,
+								"delay": 0.9,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 100
+							},
+							"gap": 0.3,
+							"mirror": true,
+							"path": "dive",
+							"speed": 92,
+							"x": 0.28
+						},
+						{
+							"angle": 78,
+							"at": 4.5,
+							"count": 4,
+							"enemy": "lancer",
+							"fire": {
+								"color": "orange",
+								"count": 3,
+								"delay": 0.7,
+								"interval": 1.5,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 96,
+								"spread": 24
+							},
+							"gap": 0.4,
+							"mirror": true,
+							"path": "curve",
+							"speed": 108,
+							"turn": -32,
+							"turn_at": 0.7,
+							"x": 0.12
+						},
+						{
+							"at": 9.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "violet",
+								"count": 16,
+								"delay": 1.0,
+								"interval": 1.2,
+								"pattern": "ring",
+								"rot_step": 8,
+								"shape": "orb",
+								"shots": 7,
+								"speed": 62
+							},
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 60,
+							"stop_y": 120,
+							"x": 0.32
+						},
+						{
+							"at": 11.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "pink",
+								"count": 5,
+								"delay": 1.4,
+								"interval": 1.6,
+								"layers": 2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 80,
+								"speed_step": 18,
+								"spread": 46
+							},
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 60,
+							"stop_y": 120,
+							"x": 0.68
+						},
+						{
+							"at": 18.0,
+							"count": 8,
+							"dx": 0.09,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 1,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 104
+							},
+							"gap": 0.18,
+							"path": "dive",
+							"speed": 104,
+							"x": 0.16
+						},
+						{
+							"at": 22.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 0.8,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 88,
+								"spread": 12
+							},
+							"gap": 0.34,
+							"path": "sweep",
+							"side": "left",
+							"speed": 100,
+							"y": 90
+						},
+						{
+							"angle": 90,
+							"at": 24.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"color": "orange",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 1.2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 92,
+								"spread": 20
+							},
+							"gap": 0.3,
+							"path": "curve",
+							"speed": 112,
+							"turn": 42,
+							"turn_at": 0.6,
+							"x": 0.55
+						},
+						{
+							"at": 13.8,
+							"count": 4,
+							"drift": 38,
+							"enemy": "mine",
+							"gap": 0.5,
+							"path": "dive",
+							"speed": 58,
+							"x": 0.24
+						},
+						{
+							"at": 28.52,
+							"count": 2,
+							"enemy": "sniper",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 1.2,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 200
+							},
+							"gap": 0.7,
+							"hold": 8.0,
+							"path": "stop",
+							"speed": 62,
+							"stop_y": 92,
+							"x": 0.74
+						},
+						{
+							"at": 23.0,
+							"count": 1,
+							"enemy": "elite_tiger",
+							"fire": {
+								"color": "gold",
+								"count": 14,
+								"delay": 1.2,
+								"interval": 1.7,
+								"pattern": "ring",
+								"shape": "cannon",
+								"shots": 7,
+								"speed": 66
+							},
+							"fire2": {
+								"color": "orange",
+								"count": 4,
+								"delay": 2.2,
+								"interval": 2.0,
+								"pattern": "aimed",
+								"shape": "big",
+								"shots": 4,
+								"speed": 120,
+								"spread": 30
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 46.0,
+					"name_key": "campaign.wave.1.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 96
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "left",
+							"speed": 96,
+							"y": 60
+						},
+						{
+							"at": 3.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 96
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "right",
+							"speed": 96,
+							"y": 100
+						},
+						{
+							"at": 7.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 4,
+								"color": "violet",
+								"delay": 1.2,
+								"interval": 0.17,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 68,
+								"spin": 9
+							},
+							"fire2": {
+								"color": "pink",
+								"count": 3,
+								"delay": 2.4,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "big",
+								"shots": 999,
+								"speed": 82,
+								"spread": 26
+							},
+							"hold": 22.0,
+							"path": "stop",
+							"speed": 42,
+							"stop_y": 130,
+							"x": 0.5
+						},
+						{
+							"at": 10.0,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 1,
+								"delay": 0.8,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 2,
+								"speed": 100
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "dive",
+							"speed": 80,
+							"x": 0.12
+						},
+						{
+							"at": 16.0,
+							"enemy": "frigate",
+							"fire": {
+								"alternate": true,
+								"color": "pink",
+								"count": 14,
+								"curve": 28,
+								"delay": 1.0,
+								"interval": 1.4,
+								"pattern": "petal",
+								"shape": "orb",
+								"shots": 8,
+								"speed": 58
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 56,
+							"stop_y": 110,
+							"x": 0.24
+						},
+						{
+							"angle": 84,
+							"at": 24.0,
+							"count": 5,
+							"enemy": "lancer",
+							"fire": {
+								"color": "orange",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 1.0,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 100,
+								"spread": 30
+							},
+							"gap": 0.4,
+							"mirror": true,
+							"path": "curve",
+							"speed": 118,
+							"turn": -38,
+							"turn_at": 0.6,
+							"x": 0.2
+						},
+						{
+							"at": 30.0,
+							"count": 10,
+							"drift": 80,
+							"dx": 0.0,
+							"enemy": "drone",
+							"fire": {
+								"color": "cyan",
+								"count": 8,
+								"delay": 0.8,
+								"interval": 9,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 62
+							},
+							"gap": 0.4,
+							"path": "dive",
+							"speed": 80,
+							"x": 0.5
+						},
+						{
+							"at": 15.0,
+							"count": 4,
+							"drift": 38,
+							"enemy": "mine",
+							"gap": 0.5,
+							"path": "dive",
+							"speed": 58,
+							"x": 0.24
+						},
+						{
+							"at": 31.0,
+							"count": 2,
+							"enemy": "sniper",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 1.2,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 200
+							},
+							"gap": 0.7,
+							"hold": 8.0,
+							"path": "stop",
+							"speed": 62,
+							"stop_y": 92,
+							"x": 0.74
+						},
+						{
+							"at": 21.0,
+							"count": 1,
+							"enemy": "elite_11",
+							"fire": {
+								"color": "orange",
+								"count": 9,
+								"delay": 1.0,
+								"interval": 1.4,
+								"pattern": "arc",
+								"shape": "sword",
+								"shots": 8,
+								"speed": 112,
+								"spread": 112
+							},
+							"fire2": {
+								"color": "pink",
+								"count": 3,
+								"delay": 2.0,
+								"interval": 1.8,
+								"pattern": "aimed",
+								"shape": "crescent",
+								"shots": 4,
+								"speed": 150,
+								"spread": 16
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 50.0,
+					"name_key": "campaign.wave.1.2"
+				}
+			]
+		},
+		{
+			"accent": "#ffc252",
+			"boss": "yuan_shao",
+			"bullet_color": "cyan",
+			"bullet_shape": "arrow",
+			"deep": "#1f0f05",
+			"id": "guandu",
+			"name": "campaign.guandu.name",
+			"sub": "campaign.guandu.subtitle",
+			"troop": "yuan",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"count": 5,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 1,
+								"delay": 0.9,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 100
+							},
+							"gap": 0.3,
+							"mirror": true,
+							"path": "dive",
+							"speed": 97,
+							"x": 0.28
+						},
+						{
+							"angle": 78,
+							"at": 4.5,
+							"count": 4,
+							"enemy": "lancer",
+							"fire": {
+								"color": "gold",
+								"count": 3,
+								"delay": 0.7,
+								"interval": 1.5,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 96,
+								"spread": 24
+							},
+							"gap": 0.4,
+							"mirror": true,
+							"path": "curve",
+							"speed": 114,
+							"turn": -32,
+							"turn_at": 0.7,
+							"x": 0.12
+						},
+						{
+							"at": 9.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "gold",
+								"count": 16,
+								"delay": 1.0,
+								"interval": 1.2,
+								"pattern": "ring",
+								"rot_step": 8,
+								"shape": "orb",
+								"shots": 7,
+								"speed": 62
+							},
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 63,
+							"stop_y": 120,
+							"x": 0.32
+						},
+						{
+							"at": 11.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "gold",
+								"count": 5,
+								"delay": 1.4,
+								"interval": 1.6,
+								"layers": 2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 80,
+								"speed_step": 18,
+								"spread": 46
+							},
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 63,
+							"stop_y": 120,
+							"x": 0.68
+						},
+						{
+							"at": 18.0,
+							"count": 8,
+							"dx": 0.09,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 1,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 104
+							},
+							"gap": 0.18,
+							"path": "dive",
+							"speed": 110,
+							"x": 0.16
+						},
+						{
+							"at": 22.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 0.8,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 88,
+								"spread": 12
+							},
+							"gap": 0.34,
+							"path": "sweep",
+							"side": "left",
+							"speed": 106,
+							"y": 90
+						},
+						{
+							"angle": 90,
+							"at": 24.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"color": "gold",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 1.2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 92,
+								"spread": 20
+							},
+							"gap": 0.3,
+							"path": "curve",
+							"speed": 118,
+							"turn": 42,
+							"turn_at": 0.6,
+							"x": 0.55
+						},
+						{
+							"at": 23.0064,
+							"count": 7,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 1,
+								"delay": 0.9,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 100
+							},
+							"gap": 0.3,
+							"mirror": false,
+							"path": "dive",
+							"speed": 97,
+							"x": 0.72
+						},
+						{
+							"at": 12.696,
+							"count": 4,
+							"drift": 38,
+							"enemy": "mine",
+							"gap": 0.5,
+							"path": "dive",
+							"speed": 58,
+							"x": 0.24
+						},
+						{
+							"at": 26.2384,
+							"count": 12,
+							"dx": 0.04,
+							"enemy": "swarm",
+							"gap": 0.1,
+							"path": "dive",
+							"speed": 158,
+							"x": 0.74
+						},
+						{
+							"at": 21.16,
+							"count": 1,
+							"enemy": "elite_03",
+							"fire": {
+								"color": "gold",
+								"count": 18,
+								"delay": 1.2,
+								"interval": 1.8,
+								"pattern": "ring",
+								"rot_step": 9,
+								"shape": "cannon",
+								"shots": 6,
+								"speed": 58
+							},
+							"fire2": {
+								"color": "orange",
+								"count": 5,
+								"delay": 2.2,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "big",
+								"shots": 4,
+								"speed": 118,
+								"spread": 34
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 42.32,
+					"name_key": "campaign.wave.4.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 96
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "left",
+							"speed": 101,
+							"y": 60
+						},
+						{
+							"at": 3.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 96
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "right",
+							"speed": 101,
+							"y": 100
+						},
+						{
+							"at": 7.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 4,
+								"color": "gold",
+								"delay": 1.2,
+								"interval": 0.17,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 68,
+								"spin": 9
+							},
+							"fire2": {
+								"color": "gold",
+								"count": 3,
+								"delay": 2.4,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "big",
+								"shots": 999,
+								"speed": 82,
+								"spread": 26
+							},
+							"hold": 22.0,
+							"path": "stop",
+							"speed": 44,
+							"stop_y": 130,
+							"x": 0.5
+						},
+						{
+							"at": 10.0,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 1,
+								"delay": 0.8,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 2,
+								"speed": 100
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "dive",
+							"speed": 84,
+							"x": 0.12
+						},
+						{
+							"at": 16.0,
+							"enemy": "frigate",
+							"fire": {
+								"alternate": true,
+								"color": "gold",
+								"count": 14,
+								"curve": 28,
+								"delay": 1.0,
+								"interval": 1.4,
+								"pattern": "petal",
+								"shape": "orb",
+								"shots": 8,
+								"speed": 58
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 59,
+							"stop_y": 110,
+							"x": 0.24
+						},
+						{
+							"angle": 84,
+							"at": 24.0,
+							"count": 5,
+							"enemy": "lancer",
+							"fire": {
+								"color": "gold",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 1.0,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 100,
+								"spread": 30
+							},
+							"gap": 0.4,
+							"mirror": true,
+							"path": "curve",
+							"speed": 125,
+							"turn": -38,
+							"turn_at": 0.6,
+							"x": 0.2
+						},
+						{
+							"at": 30.0,
+							"count": 10,
+							"drift": 80,
+							"dx": 0.0,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 8,
+								"delay": 0.8,
+								"interval": 9,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 62
+							},
+							"gap": 0.4,
+							"path": "dive",
+							"speed": 84,
+							"x": 0.5
+						},
+						{
+							"at": 24.92,
+							"count": 9,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 96
+							},
+							"gap": 0.3,
+							"mirror": true,
+							"path": "sweep",
+							"side": "left",
+							"speed": 101,
+							"x": 0.5,
+							"y": 60
+						},
+						{
+							"at": 13.8,
+							"count": 4,
+							"drift": 38,
+							"enemy": "mine",
+							"gap": 0.5,
+							"path": "dive",
+							"speed": 58,
+							"x": 0.24
+						},
+						{
+							"at": 28.52,
+							"count": 12,
+							"dx": 0.04,
+							"enemy": "swarm",
+							"gap": 0.1,
+							"path": "dive",
+							"speed": 158,
+							"x": 0.74
+						},
+						{
+							"at": 19.32,
+							"count": 1,
+							"enemy": "elite_14",
+							"fire": {
+								"color": "pink",
+								"count": 10,
+								"delay": 1.0,
+								"interval": 1.4,
+								"pattern": "arc",
+								"shape": "scythe",
+								"shots": 8,
+								"speed": 120,
+								"spread": 104
+							},
+							"fire2": {
+								"amp": 44,
+								"color": "orange",
+								"count": 3,
+								"delay": 2.0,
+								"freq": 1.6,
+								"interval": 1.7,
+								"pattern": "curtain",
+								"shape": "spear",
+								"shots": 6,
+								"speed": 104
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 46.0,
+					"name_key": "campaign.wave.4.2"
+				}
+			]
+		},
+		{
+			"accent": "#5cffa8",
+			"boss": "chun",
+			"bullet_color": "pink",
+			"bullet_shape": "arrow",
+			"deep": "#051a14",
+			"id": "changban",
+			"name": "campaign.changban.name",
+			"sub": "campaign.changban.subtitle",
+			"troop": "wei",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 0.8,
+							"count": 8,
+							"dx": 0.06,
+							"enemy": "drone",
+							"fire": {
+								"color": "jade",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 112
+							},
+							"gap": 0.16,
+							"path": "dive",
+							"speed": 120,
+							"x": 0.2
+						},
+						{
+							"at": 3.6,
+							"count": 8,
+							"dx": -0.06,
+							"enemy": "drone",
+							"fire": {
+								"color": "jade",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 112
+							},
+							"gap": 0.16,
+							"path": "dive",
+							"speed": 120,
+							"x": 0.8
+						},
+						{
+							"at": 7.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.4,
+								"interval": 0.45,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 8,
+								"speed": 118
+							},
+							"gap": 0.22,
+							"path": "sweep",
+							"side": "left",
+							"speed": 128,
+							"y": 70
+						},
+						{
+							"at": 8.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.4,
+								"interval": 0.45,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 8,
+								"speed": 118
+							},
+							"gap": 0.22,
+							"path": "sweep",
+							"side": "right",
+							"speed": 128,
+							"y": 110
+						},
+						{
+							"at": 15.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "jade",
+								"count": 7,
+								"delay": 1.0,
+								"gap": 72,
+								"interval": 1.5,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 6,
+								"speed": 92
+							},
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 64,
+							"stop_y": 100,
+							"x": 0.5
+						},
+						{
+							"at": 20.0,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "jade",
+								"count": 2,
+								"delay": 0.7,
+								"interval": 2.0,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 2,
+								"speed": 108,
+								"spread": 16
+							},
+							"gap": 0.2,
+							"mirror": true,
+							"path": "dive",
+							"speed": 110,
+							"x": 0.33
+						},
+						{
+							"angle": 90,
+							"at": 27.0,
+							"count": 10,
+							"enemy": "lancer",
+							"fire": {
+								"color": "orange",
+								"count": 2,
+								"delay": 0.4,
+								"interval": 1.0,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 110,
+								"spread": 18
+							},
+							"gap": 0.22,
+							"path": "curve",
+							"speed": 132,
+							"turn": 50,
+							"turn_at": 0.5,
+							"x": 0.5
+						},
+						{
+							"at": 13.2,
+							"count": 12,
+							"dx": 0.04,
+							"enemy": "swarm",
+							"gap": 0.1,
+							"path": "dive",
+							"speed": 158,
+							"x": 0.24
+						},
+						{
+							"at": 27.28,
+							"count": 3,
+							"enemy": "shield",
+							"fire": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 1.0,
+								"gap": 62,
+								"interval": 1.8,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 4,
+								"speed": 82
+							},
+							"gap": 0.6,
+							"path": "dive",
+							"speed": 52,
+							"x": 0.74
+						},
+						{
+							"at": 22.0,
+							"count": 1,
+							"enemy": "elite_02",
+							"fire": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 1.0,
+								"interval": 1.3,
+								"pattern": "aimed",
+								"shape": "spear",
+								"shots": 8,
+								"speed": 125,
+								"spread": 30
+							},
+							"fire2": {
+								"color": "jade",
+								"count": 5,
+								"delay": 2.1,
+								"gap": 78,
+								"interval": 2.1,
+								"pattern": "wall",
+								"shape": "ring",
+								"shots": 4,
+								"speed": 95
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 44.0,
+					"name_key": "campaign.wave.2.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 4,
+								"color": "violet",
+								"delay": 1.2,
+								"interval": 0.2,
+								"pattern": "cross",
+								"rot_step": 7,
+								"shape": "rice",
+								"shots": 999,
+								"speed": 84
+							},
+							"fire2": {
+								"color": "jade",
+								"count": 5,
+								"delay": 2.6,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 96,
+								"spread": 40
+							},
+							"hold": 24.0,
+							"path": "stop",
+							"speed": 44,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 4.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.6,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 104
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "left",
+							"speed": 110,
+							"y": 200
+						},
+						{
+							"at": 5.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.6,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 104
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "right",
+							"speed": 110,
+							"y": 240
+						},
+						{
+							"at": 12.0,
+							"count": 7,
+							"enemy": "drone",
+							"fire": {
+								"color": "jade",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 116,
+								"spread": 14
+							},
+							"gap": 0.16,
+							"mirror": true,
+							"path": "dive",
+							"speed": 128,
+							"x": 0.1
+						},
+						{
+							"at": 18.0,
+							"enemy": "frigate",
+							"fire": {
+								"accel": 70,
+								"color": "pink",
+								"count": 12,
+								"delay": 1.0,
+								"interval": 1.6,
+								"pattern": "bloom",
+								"shape": "orb",
+								"shots": 6,
+								"speed": 40
+							},
+							"hold": 9.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 60,
+							"stop_y": 96,
+							"x": 0.2
+						},
+						{
+							"angle": 86,
+							"at": 26.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"color": "orange",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 0.9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 118,
+								"spread": 22
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "curve",
+							"speed": 138,
+							"turn": -44,
+							"turn_at": 0.5,
+							"x": 0.3
+						},
+						{
+							"at": 33.0,
+							"count": 12,
+							"drift": 110,
+							"enemy": "drone",
+							"fire": {
+								"color": "jade",
+								"count": 10,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 70
+							},
+							"gap": 0.36,
+							"path": "dive",
+							"speed": 90,
+							"x": 0.5
+						},
+						{
+							"at": 14.4,
+							"count": 12,
+							"dx": 0.04,
+							"enemy": "swarm",
+							"gap": 0.1,
+							"path": "dive",
+							"speed": 158,
+							"x": 0.24
+						},
+						{
+							"at": 29.76,
+							"count": 3,
+							"enemy": "shield",
+							"fire": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 1.0,
+								"gap": 62,
+								"interval": 1.8,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 4,
+								"speed": 82
+							},
+							"gap": 0.6,
+							"path": "dive",
+							"speed": 52,
+							"x": 0.74
+						},
+						{
+							"at": 20.16,
+							"count": 1,
+							"enemy": "elite_13",
+							"fire": {
+								"arms": 4,
+								"color": "cyan",
+								"delay": 1.1,
+								"interval": 1.5,
+								"pattern": "cross",
+								"rot_step": 8,
+								"shape": "cannon",
+								"shots": 7,
+								"speed": 92
+							},
+							"fire2": {
+								"color": "violet",
+								"count": 4,
+								"delay": 2.2,
+								"interval": 2.0,
+								"pattern": "aimed",
+								"shape": "big",
+								"shots": 4,
+								"speed": 135,
+								"spread": 26
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 48.0,
+					"name_key": "campaign.wave.2.2"
+				}
+			]
+		},
+		{
+			"accent": "#ff7533",
+			"boss": "ark",
+			"bullet_color": "cyan",
+			"bullet_shape": "arrow",
+			"deep": "#260805",
+			"id": "chibi",
+			"name": "campaign.chibi.name",
+			"sub": "campaign.chibi.subtitle",
+			"troop": "wu",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 0.9,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "orange",
+								"count": 2,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 104,
+								"spread": 18
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "dive",
+							"speed": 100,
+							"x": 0.25
+						},
+						{
+							"angle": 76,
+							"at": 5.0,
+							"count": 5,
+							"enemy": "lancer",
+							"fire": {
+								"color": "pink",
+								"count": 4,
+								"delay": 0.6,
+								"interval": 1.2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 96,
+								"spread": 34
+							},
+							"gap": 0.36,
+							"mirror": true,
+							"path": "curve",
+							"speed": 112,
+							"turn": -36,
+							"turn_at": 0.7,
+							"x": 0.1
+						},
+						{
+							"at": 10.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "orange",
+								"count": 18,
+								"curve": 30,
+								"delay": 1.0,
+								"interval": 1.15,
+								"pattern": "petal",
+								"shape": "big",
+								"shots": 8,
+								"speed": 62
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 56,
+							"stop_y": 110,
+							"x": 0.5
+						},
+						{
+							"at": 15.0,
+							"count": 8,
+							"dx": 0.1,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 108
+							},
+							"gap": 0.18,
+							"path": "dive",
+							"speed": 112,
+							"x": 0.15
+						},
+						{
+							"at": 19.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 2,
+								"delay": 0.4,
+								"interval": 0.7,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 100,
+								"spread": 10
+							},
+							"gap": 0.28,
+							"path": "sweep",
+							"side": "left",
+							"speed": 106,
+							"y": 80
+						},
+						{
+							"at": 24.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "orange",
+								"count": 20,
+								"delay": 1.0,
+								"interval": 1.25,
+								"pattern": "ring",
+								"rot_step": 9,
+								"shape": "big",
+								"shots": 6,
+								"speed": 60
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 60,
+							"stop_y": 96,
+							"x": 0.24
+						},
+						{
+							"at": 32.0,
+							"count": 10,
+							"drift": 90,
+							"enemy": "drone",
+							"fire": {
+								"color": "orange",
+								"count": 3,
+								"delay": 0.8,
+								"interval": 9,
+								"pattern": "rain",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 100
+							},
+							"gap": 0.4,
+							"path": "dive",
+							"speed": 90,
+							"x": 0.5
+						},
+						{
+							"at": 13.8,
+							"count": 2,
+							"enemy": "bomber",
+							"fire": {
+								"color": "orange",
+								"count": 12,
+								"delay": 1.2,
+								"interval": 1.6,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 5,
+								"speed": 58
+							},
+							"gap": 0.8,
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 46,
+							"stop_y": 108,
+							"x": 0.24
+						},
+						{
+							"at": 28.52,
+							"count": 1,
+							"enemy": "turret",
+							"fire": {
+								"arms": 3,
+								"color": "violet",
+								"delay": 1.0,
+								"interval": 0.22,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 66,
+								"spin": 8
+							},
+							"gap": 0.35,
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 38,
+							"stop_y": 86,
+							"x": 0.74
+						},
+						{
+							"at": 23.0,
+							"count": 1,
+							"enemy": "elite_06",
+							"fire": {
+								"color": "cyan",
+								"count": 16,
+								"delay": 1.1,
+								"interval": 1.5,
+								"pattern": "ring",
+								"shape": "ring",
+								"shots": 7,
+								"speed": 60
+							},
+							"fire2": {
+								"color": "violet",
+								"count": 8,
+								"delay": 2.1,
+								"interval": 2.0,
+								"pattern": "arc",
+								"shape": "crescent",
+								"shots": 4,
+								"speed": 105,
+								"spread": 90
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 46.0,
+					"name_key": "campaign.wave.3.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 6,
+								"color": "orange",
+								"delay": 1.0,
+								"interval": 0.16,
+								"pattern": "spiral",
+								"shape": "rice",
+								"shots": 999,
+								"speed": 74,
+								"spin": 12
+							},
+							"fire2": {
+								"color": "gold",
+								"count": 9,
+								"delay": 2.4,
+								"interval": 1.9,
+								"pattern": "arc",
+								"shape": "big",
+								"shots": 999,
+								"speed": 90,
+								"spread": 120
+							},
+							"hold": 26.0,
+							"path": "stop",
+							"speed": 40,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 3.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 106
+							},
+							"gap": 0.26,
+							"path": "sweep",
+							"side": "left",
+							"speed": 112,
+							"y": 190
+						},
+						{
+							"at": 4.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 106
+							},
+							"gap": 0.26,
+							"path": "sweep",
+							"side": "right",
+							"speed": 112,
+							"y": 230
+						},
+						{
+							"at": 12.0,
+							"enemy": "frigate",
+							"fire": {
+								"arms": 4,
+								"color": "pink",
+								"delay": 0.8,
+								"interval": 1.1,
+								"pattern": "cross",
+								"rot_step": 9,
+								"shape": "big",
+								"shots": 6,
+								"speed": 88
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 60,
+							"stop_y": 100,
+							"x": 0.3
+						},
+						{
+							"at": 20.0,
+							"count": 9,
+							"enemy": "drone",
+							"fire": {
+								"color": "orange",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 112,
+								"spread": 16
+							},
+							"gap": 0.14,
+							"mirror": true,
+							"path": "dive",
+							"speed": 124,
+							"x": 0.12
+						},
+						{
+							"angle": 90,
+							"at": 27.0,
+							"count": 10,
+							"enemy": "lancer",
+							"fire": {
+								"color": "pink",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 0.9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 104,
+								"spread": 26
+							},
+							"gap": 0.2,
+							"path": "curve",
+							"speed": 126,
+							"turn": 46,
+							"turn_at": 0.5,
+							"x": 0.5
+						},
+						{
+							"at": 35.0,
+							"count": 12,
+							"drift": 120,
+							"enemy": "drone",
+							"fire": {
+								"accel": 80,
+								"color": "orange",
+								"count": 8,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "bloom",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 46
+							},
+							"gap": 0.3,
+							"path": "dive",
+							"speed": 96,
+							"x": 0.5
+						},
+						{
+							"at": 15.0,
+							"count": 2,
+							"enemy": "bomber",
+							"fire": {
+								"color": "orange",
+								"count": 12,
+								"delay": 1.2,
+								"interval": 1.6,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 5,
+								"speed": 58
+							},
+							"gap": 0.8,
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 46,
+							"stop_y": 108,
+							"x": 0.24
+						},
+						{
+							"at": 31.0,
+							"count": 1,
+							"enemy": "turret",
+							"fire": {
+								"arms": 3,
+								"color": "violet",
+								"delay": 1.0,
+								"interval": 0.22,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 66,
+								"spin": 8
+							},
+							"gap": 0.35,
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 38,
+							"stop_y": 86,
+							"x": 0.74
+						},
+						{
+							"at": 21.0,
+							"count": 1,
+							"enemy": "elite_12",
+							"fire": {
+								"accel": 72,
+								"color": "pink",
+								"count": 14,
+								"delay": 1.2,
+								"interval": 1.7,
+								"pattern": "bloom",
+								"shape": "ring",
+								"shots": 6,
+								"speed": 52
+							},
+							"fire2": {
+								"color": "cyan",
+								"count": 12,
+								"delay": 2.3,
+								"interval": 2.1,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 4,
+								"speed": 86
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 50.0,
+					"name_key": "campaign.wave.3.2"
+				}
+			]
+		},
+		{
+			"accent": "#6bc7ff",
+			"boss": "zhang_liao_boss",
+			"bullet_color": "gold",
+			"bullet_shape": "arrow",
+			"deep": "#050d24",
+			"id": "hefei",
+			"name": "campaign.hefei.name",
+			"sub": "campaign.hefei.subtitle",
+			"troop": "wei",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 0.8,
+							"count": 8,
+							"dx": 0.06,
+							"enemy": "drone",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 112
+							},
+							"gap": 0.16,
+							"path": "dive",
+							"speed": 132,
+							"x": 0.2
+						},
+						{
+							"at": 3.6,
+							"count": 8,
+							"dx": -0.06,
+							"enemy": "drone",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 112
+							},
+							"gap": 0.16,
+							"path": "dive",
+							"speed": 132,
+							"x": 0.8
+						},
+						{
+							"at": 7.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.4,
+								"interval": 0.45,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 8,
+								"speed": 118
+							},
+							"gap": 0.22,
+							"path": "sweep",
+							"side": "left",
+							"speed": 140,
+							"y": 70
+						},
+						{
+							"at": 8.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.4,
+								"interval": 0.45,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 8,
+								"speed": 118
+							},
+							"gap": 0.22,
+							"path": "sweep",
+							"side": "right",
+							"speed": 140,
+							"y": 110
+						},
+						{
+							"at": 15.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "cyan",
+								"count": 7,
+								"delay": 1.0,
+								"gap": 72,
+								"interval": 1.5,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 6,
+								"speed": 92
+							},
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 70,
+							"stop_y": 100,
+							"x": 0.5
+						},
+						{
+							"at": 20.0,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "cyan",
+								"count": 2,
+								"delay": 0.7,
+								"interval": 2.0,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 2,
+								"speed": 108,
+								"spread": 16
+							},
+							"gap": 0.2,
+							"mirror": true,
+							"path": "dive",
+							"speed": 121,
+							"x": 0.33
+						},
+						{
+							"angle": 90,
+							"at": 27.0,
+							"count": 10,
+							"enemy": "lancer",
+							"fire": {
+								"color": "cyan",
+								"count": 2,
+								"delay": 0.4,
+								"interval": 1.0,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 110,
+								"spread": 18
+							},
+							"gap": 0.22,
+							"path": "curve",
+							"speed": 145,
+							"turn": 50,
+							"turn_at": 0.5,
+							"x": 0.5
+						},
+						{
+							"at": 21.8496,
+							"count": 10,
+							"dx": 0.06,
+							"enemy": "drone",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 112
+							},
+							"gap": 0.16,
+							"mirror": true,
+							"path": "dive",
+							"speed": 132,
+							"x": 0.8
+						},
+						{
+							"at": 12.144,
+							"count": 2,
+							"enemy": "sniper",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 1.2,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 200
+							},
+							"gap": 0.7,
+							"hold": 8.0,
+							"path": "stop",
+							"speed": 62,
+							"stop_y": 92,
+							"x": 0.24
+						},
+						{
+							"at": 25.0976,
+							"count": 3,
+							"enemy": "shield",
+							"fire": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 1.0,
+								"gap": 62,
+								"interval": 1.8,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 4,
+								"speed": 82
+							},
+							"gap": 0.6,
+							"path": "dive",
+							"speed": 52,
+							"x": 0.74
+						},
+						{
+							"at": 20.24,
+							"count": 1,
+							"enemy": "elite_04",
+							"fire": {
+								"arms": 5,
+								"color": "gold",
+								"delay": 1.0,
+								"interval": 1.4,
+								"pattern": "cross",
+								"rot_step": 7,
+								"shape": "bolt",
+								"shots": 8,
+								"speed": 98
+							},
+							"fire2": {
+								"accel": 64,
+								"color": "violet",
+								"count": 12,
+								"delay": 2.2,
+								"interval": 2.0,
+								"pattern": "bloom",
+								"shape": "eye",
+								"shots": 4,
+								"speed": 48
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 40.48,
+					"name_key": "campaign.wave.5.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 4,
+								"color": "cyan",
+								"delay": 1.2,
+								"interval": 0.2,
+								"pattern": "cross",
+								"rot_step": 7,
+								"shape": "rice",
+								"shots": 999,
+								"speed": 84
+							},
+							"fire2": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 2.6,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 96,
+								"spread": 40
+							},
+							"hold": 24.0,
+							"path": "stop",
+							"speed": 48,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 4.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.6,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 104
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "left",
+							"speed": 121,
+							"y": 200
+						},
+						{
+							"at": 5.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "cyan",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.6,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 104
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "right",
+							"speed": 121,
+							"y": 240
+						},
+						{
+							"at": 12.0,
+							"count": 7,
+							"enemy": "drone",
+							"fire": {
+								"color": "cyan",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 116,
+								"spread": 14
+							},
+							"gap": 0.16,
+							"mirror": true,
+							"path": "dive",
+							"speed": 140,
+							"x": 0.1
+						},
+						{
+							"at": 18.0,
+							"enemy": "frigate",
+							"fire": {
+								"accel": 70,
+								"color": "cyan",
+								"count": 12,
+								"delay": 1.0,
+								"interval": 1.6,
+								"pattern": "bloom",
+								"shape": "orb",
+								"shots": 6,
+								"speed": 40
+							},
+							"hold": 9.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 66,
+							"stop_y": 96,
+							"x": 0.2
+						},
+						{
+							"angle": 86,
+							"at": 26.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"color": "cyan",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 0.9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 118,
+								"spread": 22
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "curve",
+							"speed": 151,
+							"turn": -44,
+							"turn_at": 0.5,
+							"x": 0.3
+						},
+						{
+							"at": 33.0,
+							"count": 12,
+							"drift": 110,
+							"enemy": "drone",
+							"fire": {
+								"color": "cyan",
+								"count": 10,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 70
+							},
+							"gap": 0.36,
+							"path": "dive",
+							"speed": 99,
+							"x": 0.5
+						},
+						{
+							"at": 23.9632,
+							"count": 6,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 4,
+								"color": "cyan",
+								"delay": 1.2,
+								"interval": 0.2,
+								"pattern": "cross",
+								"rot_step": 7,
+								"shape": "rice",
+								"shots": 999,
+								"speed": 84
+							},
+							"fire2": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 2.6,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 96,
+								"spread": 40
+							},
+							"hold": 24.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 48,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 13.248,
+							"count": 2,
+							"enemy": "sniper",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 1.2,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 200
+							},
+							"gap": 0.7,
+							"hold": 8.0,
+							"path": "stop",
+							"speed": 62,
+							"stop_y": 92,
+							"x": 0.24
+						},
+						{
+							"at": 27.3792,
+							"count": 3,
+							"enemy": "shield",
+							"fire": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 1.0,
+								"gap": 62,
+								"interval": 1.8,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 4,
+								"speed": 82
+							},
+							"gap": 0.6,
+							"path": "dive",
+							"speed": 52,
+							"x": 0.74
+						},
+						{
+							"at": 18.5472,
+							"count": 1,
+							"enemy": "elite_15",
+							"fire": {
+								"color": "orange",
+								"count": 16,
+								"curve": 26,
+								"delay": 1.1,
+								"interval": 1.6,
+								"pattern": "petal",
+								"shape": "feather",
+								"shots": 7,
+								"speed": 62
+							},
+							"fire2": {
+								"color": "gold",
+								"count": 5,
+								"delay": 2.2,
+								"interval": 1.9,
+								"pattern": "aimed",
+								"shape": "sword",
+								"shots": 4,
+								"speed": 132,
+								"spread": 22
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 44.16,
+					"name_key": "campaign.wave.5.2"
+				}
+			]
+		},
+		{
+			"accent": "#ff7538",
+			"boss": "lu_xun_boss",
+			"bullet_color": "cyan",
+			"bullet_shape": "arrow",
+			"deep": "#1f0a05",
+			"id": "yiling",
+			"name": "campaign.yiling.name",
+			"sub": "campaign.yiling.subtitle",
+			"troop": "wu_fire",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 0.9,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "orange",
+								"count": 2,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 104,
+								"spread": 18
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "dive",
+							"speed": 112,
+							"x": 0.25
+						},
+						{
+							"angle": 76,
+							"at": 5.0,
+							"count": 5,
+							"enemy": "lancer",
+							"fire": {
+								"color": "orange",
+								"count": 4,
+								"delay": 0.6,
+								"interval": 1.2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 96,
+								"spread": 34
+							},
+							"gap": 0.36,
+							"mirror": true,
+							"path": "curve",
+							"speed": 125,
+							"turn": -36,
+							"turn_at": 0.7,
+							"x": 0.1
+						},
+						{
+							"at": 10.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "orange",
+								"count": 18,
+								"curve": 30,
+								"delay": 1.0,
+								"interval": 1.15,
+								"pattern": "petal",
+								"shape": "big",
+								"shots": 8,
+								"speed": 62
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 62,
+							"stop_y": 110,
+							"x": 0.5
+						},
+						{
+							"at": 15.0,
+							"count": 8,
+							"dx": 0.1,
+							"enemy": "drone",
+							"fire": {
+								"color": "orange",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 108
+							},
+							"gap": 0.18,
+							"path": "dive",
+							"speed": 125,
+							"x": 0.15
+						},
+						{
+							"at": 19.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "orange",
+								"count": 2,
+								"delay": 0.4,
+								"interval": 0.7,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 100,
+								"spread": 10
+							},
+							"gap": 0.28,
+							"path": "sweep",
+							"side": "left",
+							"speed": 118,
+							"y": 80
+						},
+						{
+							"at": 24.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "orange",
+								"count": 20,
+								"delay": 1.0,
+								"interval": 1.25,
+								"pattern": "ring",
+								"rot_step": 9,
+								"shape": "big",
+								"shots": 6,
+								"speed": 60
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 67,
+							"stop_y": 96,
+							"x": 0.24
+						},
+						{
+							"at": 32.0,
+							"count": 10,
+							"drift": 90,
+							"enemy": "drone",
+							"fire": {
+								"color": "orange",
+								"count": 3,
+								"delay": 0.8,
+								"interval": 9,
+								"pattern": "rain",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 100
+							},
+							"gap": 0.4,
+							"path": "dive",
+							"speed": 100,
+							"x": 0.5
+						},
+						{
+							"at": 22.9064,
+							"count": 8,
+							"enemy": "drone",
+							"fire": {
+								"color": "orange",
+								"count": 2,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 104,
+								"spread": 18
+							},
+							"gap": 0.24,
+							"mirror": false,
+							"path": "dive",
+							"speed": 112,
+							"x": 0.75
+						},
+						{
+							"at": 12.696,
+							"count": 2,
+							"enemy": "bomber",
+							"fire": {
+								"color": "orange",
+								"count": 12,
+								"delay": 1.2,
+								"interval": 1.6,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 5,
+								"speed": 58
+							},
+							"gap": 0.8,
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 46,
+							"stop_y": 108,
+							"x": 0.24
+						},
+						{
+							"at": 26.2384,
+							"count": 1,
+							"enemy": "turret",
+							"fire": {
+								"arms": 3,
+								"color": "violet",
+								"delay": 1.0,
+								"interval": 0.22,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 66,
+								"spin": 8
+							},
+							"gap": 0.35,
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 38,
+							"stop_y": 86,
+							"x": 0.74
+						},
+						{
+							"at": 21.16,
+							"count": 1,
+							"enemy": "elite_10",
+							"fire": {
+								"color": "orange",
+								"count": 18,
+								"curve": 30,
+								"delay": 1.1,
+								"interval": 1.6,
+								"pattern": "petal",
+								"shape": "feather",
+								"shots": 7,
+								"speed": 58
+							},
+							"fire2": {
+								"accel": 78,
+								"color": "jade",
+								"count": 12,
+								"delay": 2.3,
+								"interval": 2.1,
+								"pattern": "bloom",
+								"shape": "ring",
+								"shots": 4,
+								"speed": 44
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 42.32,
+					"name_key": "campaign.wave.6.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 6,
+								"color": "orange",
+								"delay": 1.0,
+								"interval": 0.16,
+								"pattern": "spiral",
+								"shape": "rice",
+								"shots": 999,
+								"speed": 74,
+								"spin": 12
+							},
+							"fire2": {
+								"color": "orange",
+								"count": 9,
+								"delay": 2.4,
+								"interval": 1.9,
+								"pattern": "arc",
+								"shape": "big",
+								"shots": 999,
+								"speed": 90,
+								"spread": 120
+							},
+							"hold": 26.0,
+							"path": "stop",
+							"speed": 44,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 3.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "orange",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 106
+							},
+							"gap": 0.26,
+							"path": "sweep",
+							"side": "left",
+							"speed": 125,
+							"y": 190
+						},
+						{
+							"at": 4.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "orange",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 106
+							},
+							"gap": 0.26,
+							"path": "sweep",
+							"side": "right",
+							"speed": 125,
+							"y": 230
+						},
+						{
+							"at": 12.0,
+							"enemy": "frigate",
+							"fire": {
+								"arms": 4,
+								"color": "orange",
+								"delay": 0.8,
+								"interval": 1.1,
+								"pattern": "cross",
+								"rot_step": 9,
+								"shape": "big",
+								"shots": 6,
+								"speed": 88
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 67,
+							"stop_y": 100,
+							"x": 0.3
+						},
+						{
+							"at": 20.0,
+							"count": 9,
+							"enemy": "drone",
+							"fire": {
+								"color": "orange",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 112,
+								"spread": 16
+							},
+							"gap": 0.14,
+							"mirror": true,
+							"path": "dive",
+							"speed": 138,
+							"x": 0.12
+						},
+						{
+							"angle": 90,
+							"at": 27.0,
+							"count": 10,
+							"enemy": "lancer",
+							"fire": {
+								"color": "orange",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 0.9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 104,
+								"spread": 26
+							},
+							"gap": 0.2,
+							"path": "curve",
+							"speed": 141,
+							"turn": 46,
+							"turn_at": 0.5,
+							"x": 0.5
+						},
+						{
+							"at": 35.0,
+							"count": 12,
+							"drift": 120,
+							"enemy": "drone",
+							"fire": {
+								"accel": 80,
+								"color": "orange",
+								"count": 8,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "bloom",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 46
+							},
+							"gap": 0.3,
+							"path": "dive",
+							"speed": 107,
+							"x": 0.5
+						},
+						{
+							"at": 24.92,
+							"count": 6,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 6,
+								"color": "orange",
+								"delay": 1.0,
+								"interval": 0.16,
+								"pattern": "spiral",
+								"shape": "rice",
+								"shots": 999,
+								"speed": 74,
+								"spin": 12
+							},
+							"fire2": {
+								"color": "orange",
+								"count": 9,
+								"delay": 2.4,
+								"interval": 1.9,
+								"pattern": "arc",
+								"shape": "big",
+								"shots": 999,
+								"speed": 90,
+								"spread": 120
+							},
+							"hold": 26.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 44,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 13.8,
+							"count": 2,
+							"enemy": "bomber",
+							"fire": {
+								"color": "orange",
+								"count": 12,
+								"delay": 1.2,
+								"interval": 1.6,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 5,
+								"speed": 58
+							},
+							"gap": 0.8,
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 46,
+							"stop_y": 108,
+							"x": 0.24
+						},
+						{
+							"at": 28.52,
+							"count": 1,
+							"enemy": "turret",
+							"fire": {
+								"arms": 3,
+								"color": "violet",
+								"delay": 1.0,
+								"interval": 0.22,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 66,
+								"spin": 8
+							},
+							"gap": 0.35,
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 38,
+							"stop_y": 86,
+							"x": 0.74
+						},
+						{
+							"at": 19.32,
+							"count": 1,
+							"enemy": "elite_16",
+							"fire": {
+								"color": "violet",
+								"count": 4,
+								"delay": 1.0,
+								"interval": 1.3,
+								"pattern": "aimed",
+								"shape": "halberd",
+								"shots": 8,
+								"speed": 145,
+								"spread": 18
+							},
+							"fire2": {
+								"color": "pink",
+								"count": 18,
+								"delay": 2.0,
+								"interval": 2.0,
+								"pattern": "ring",
+								"shape": "bolt",
+								"shots": 4,
+								"speed": 62
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 46.0,
+					"name_key": "campaign.wave.6.2"
+				}
+			]
+		},
+		{
+			"accent": "#ff614d",
+			"boss": "sun_quan_boss",
+			"bullet_color": "cyan",
+			"bullet_shape": "arrow",
+			"deep": "#210808",
+			"id": "jianye",
+			"name": "campaign.jianye.name",
+			"sub": "campaign.jianye.subtitle",
+			"troop": "wu",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 0.8,
+							"count": 8,
+							"dx": 0.06,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 112
+							},
+							"gap": 0.16,
+							"path": "dive",
+							"speed": 141,
+							"x": 0.2
+						},
+						{
+							"at": 3.6,
+							"count": 8,
+							"dx": -0.06,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 112
+							},
+							"gap": 0.16,
+							"path": "dive",
+							"speed": 141,
+							"x": 0.8
+						},
+						{
+							"at": 7.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "pink",
+								"count": 1,
+								"delay": 0.4,
+								"interval": 0.45,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 8,
+								"speed": 118
+							},
+							"gap": 0.22,
+							"path": "sweep",
+							"side": "left",
+							"speed": 151,
+							"y": 70
+						},
+						{
+							"at": 8.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "pink",
+								"count": 1,
+								"delay": 0.4,
+								"interval": 0.45,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 8,
+								"speed": 118
+							},
+							"gap": 0.22,
+							"path": "sweep",
+							"side": "right",
+							"speed": 151,
+							"y": 110
+						},
+						{
+							"at": 15.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "pink",
+								"count": 7,
+								"delay": 1.0,
+								"gap": 72,
+								"interval": 1.5,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 6,
+								"speed": 92
+							},
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 75,
+							"stop_y": 100,
+							"x": 0.5
+						},
+						{
+							"at": 20.0,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 2,
+								"delay": 0.7,
+								"interval": 2.0,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 2,
+								"speed": 108,
+								"spread": 16
+							},
+							"gap": 0.2,
+							"mirror": true,
+							"path": "dive",
+							"speed": 129,
+							"x": 0.33
+						},
+						{
+							"angle": 90,
+							"at": 27.0,
+							"count": 10,
+							"enemy": "lancer",
+							"fire": {
+								"color": "pink",
+								"count": 2,
+								"delay": 0.4,
+								"interval": 1.0,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 110,
+								"spread": 18
+							},
+							"gap": 0.22,
+							"path": "curve",
+							"speed": 155,
+							"turn": 50,
+							"turn_at": 0.5,
+							"x": 0.5
+						},
+						{
+							"at": 21.8496,
+							"count": 10,
+							"dx": 0.06,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 112
+							},
+							"gap": 0.16,
+							"mirror": true,
+							"path": "dive",
+							"speed": 141,
+							"x": 0.8
+						},
+						{
+							"at": 12.144,
+							"count": 12,
+							"dx": 0.04,
+							"enemy": "swarm",
+							"gap": 0.1,
+							"path": "dive",
+							"speed": 158,
+							"x": 0.24
+						},
+						{
+							"at": 25.0976,
+							"count": 2,
+							"enemy": "sniper",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 1.2,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 200
+							},
+							"gap": 0.7,
+							"hold": 8.0,
+							"path": "stop",
+							"speed": 62,
+							"stop_y": 92,
+							"x": 0.74
+						},
+						{
+							"at": 20.24,
+							"count": 1,
+							"enemy": "elite_07",
+							"fire": {
+								"arms": 3,
+								"color": "pink",
+								"delay": 1.1,
+								"interval": 1.5,
+								"pattern": "spiral",
+								"shape": "ring",
+								"shots": 7,
+								"speed": 88,
+								"spin": -14
+							},
+							"fire2": {
+								"color": "violet",
+								"count": 20,
+								"delay": 2.2,
+								"interval": 2.0,
+								"pattern": "ring",
+								"rot_step": 10,
+								"shape": "big",
+								"shots": 4,
+								"speed": 58
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 40.48,
+					"name_key": "campaign.wave.8.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 4,
+								"color": "pink",
+								"delay": 1.2,
+								"interval": 0.2,
+								"pattern": "cross",
+								"rot_step": 7,
+								"shape": "rice",
+								"shots": 999,
+								"speed": 84
+							},
+							"fire2": {
+								"color": "pink",
+								"count": 5,
+								"delay": 2.6,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 96,
+								"spread": 40
+							},
+							"hold": 24.0,
+							"path": "stop",
+							"speed": 51,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 4.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "pink",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.6,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 104
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "left",
+							"speed": 129,
+							"y": 200
+						},
+						{
+							"at": 5.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "pink",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.6,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 104
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "right",
+							"speed": 129,
+							"y": 240
+						},
+						{
+							"at": 12.0,
+							"count": 7,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 116,
+								"spread": 14
+							},
+							"gap": 0.16,
+							"mirror": true,
+							"path": "dive",
+							"speed": 151,
+							"x": 0.1
+						},
+						{
+							"at": 18.0,
+							"enemy": "frigate",
+							"fire": {
+								"accel": 70,
+								"color": "pink",
+								"count": 12,
+								"delay": 1.0,
+								"interval": 1.6,
+								"pattern": "bloom",
+								"shape": "orb",
+								"shots": 6,
+								"speed": 40
+							},
+							"hold": 9.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 70,
+							"stop_y": 96,
+							"x": 0.2
+						},
+						{
+							"angle": 86,
+							"at": 26.0,
+							"count": 8,
+							"enemy": "lancer",
+							"fire": {
+								"color": "pink",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 0.9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 118,
+								"spread": 22
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "curve",
+							"speed": 162,
+							"turn": -44,
+							"turn_at": 0.5,
+							"x": 0.3
+						},
+						{
+							"at": 33.0,
+							"count": 12,
+							"drift": 110,
+							"enemy": "drone",
+							"fire": {
+								"color": "pink",
+								"count": 10,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 70
+							},
+							"gap": 0.36,
+							"path": "dive",
+							"speed": 106,
+							"x": 0.5
+						},
+						{
+							"at": 23.9632,
+							"count": 6,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 4,
+								"color": "pink",
+								"delay": 1.2,
+								"interval": 0.2,
+								"pattern": "cross",
+								"rot_step": 7,
+								"shape": "rice",
+								"shots": 999,
+								"speed": 84
+							},
+							"fire2": {
+								"color": "pink",
+								"count": 5,
+								"delay": 2.6,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 96,
+								"spread": 40
+							},
+							"hold": 24.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 51,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 13.248,
+							"count": 12,
+							"dx": 0.04,
+							"enemy": "swarm",
+							"gap": 0.1,
+							"path": "dive",
+							"speed": 158,
+							"x": 0.24
+						},
+						{
+							"at": 27.3792,
+							"count": 2,
+							"enemy": "sniper",
+							"fire": {
+								"color": "cyan",
+								"count": 1,
+								"delay": 1.2,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 200
+							},
+							"gap": 0.7,
+							"hold": 8.0,
+							"path": "stop",
+							"speed": 62,
+							"stop_y": 92,
+							"x": 0.74
+						},
+						{
+							"at": 18.5472,
+							"count": 1,
+							"enemy": "elite_09",
+							"fire": {
+								"color": "jade",
+								"count": 5,
+								"delay": 0.9,
+								"interval": 1.2,
+								"pattern": "aimed",
+								"shape": "bolt",
+								"shots": 9,
+								"speed": 140,
+								"spread": 32
+							},
+							"fire2": {
+								"color": "cyan",
+								"count": 6,
+								"delay": 2.0,
+								"gap": 68,
+								"interval": 1.8,
+								"pattern": "wall",
+								"shape": "spear",
+								"shots": 4,
+								"speed": 110
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 44.16,
+					"name_key": "campaign.wave.8.2"
+				}
+			]
+		},
+		{
+			"accent": "#b275ff",
+			"boss": "sima_boss",
+			"bullet_color": "gold",
+			"bullet_shape": "arrow",
+			"deep": "#0f0821",
+			"id": "wuzhang",
+			"name": "campaign.wuzhang.name",
+			"sub": "campaign.wuzhang.subtitle",
+			"troop": "sima",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"count": 5,
+							"enemy": "drone",
+							"fire": {
+								"color": "violet",
+								"count": 1,
+								"delay": 0.9,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 100
+							},
+							"gap": 0.3,
+							"mirror": true,
+							"path": "dive",
+							"speed": 105,
+							"x": 0.28
+						},
+						{
+							"angle": 78,
+							"at": 4.5,
+							"count": 4,
+							"enemy": "lancer",
+							"fire": {
+								"color": "violet",
+								"count": 3,
+								"delay": 0.7,
+								"interval": 1.5,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 96,
+								"spread": 24
+							},
+							"gap": 0.4,
+							"mirror": true,
+							"path": "curve",
+							"speed": 124,
+							"turn": -32,
+							"turn_at": 0.7,
+							"x": 0.12
+						},
+						{
+							"at": 9.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "violet",
+								"count": 16,
+								"delay": 1.0,
+								"interval": 1.2,
+								"pattern": "ring",
+								"rot_step": 8,
+								"shape": "orb",
+								"shots": 7,
+								"speed": 62
+							},
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 69,
+							"stop_y": 120,
+							"x": 0.32
+						},
+						{
+							"at": 11.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "violet",
+								"count": 5,
+								"delay": 1.4,
+								"interval": 1.6,
+								"layers": 2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 80,
+								"speed_step": 18,
+								"spread": 46
+							},
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 69,
+							"stop_y": 120,
+							"x": 0.68
+						},
+						{
+							"at": 18.0,
+							"count": 8,
+							"dx": 0.09,
+							"enemy": "drone",
+							"fire": {
+								"color": "violet",
+								"count": 1,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 104
+							},
+							"gap": 0.18,
+							"path": "dive",
+							"speed": 119,
+							"x": 0.16
+						},
+						{
+							"at": 22.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "violet",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 0.8,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 4,
+								"speed": 88,
+								"spread": 12
+							},
+							"gap": 0.34,
+							"path": "sweep",
+							"side": "left",
+							"speed": 114,
+							"y": 90
+						},
+						{
+							"angle": 90,
+							"at": 24.0,
+							"count": 6,
+							"enemy": "lancer",
+							"fire": {
+								"color": "violet",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 1.2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 2,
+								"speed": 92,
+								"spread": 20
+							},
+							"gap": 0.3,
+							"path": "curve",
+							"speed": 128,
+							"turn": 42,
+							"turn_at": 0.6,
+							"x": 0.55
+						},
+						{
+							"at": 23.0064,
+							"count": 7,
+							"enemy": "drone",
+							"fire": {
+								"color": "violet",
+								"count": 1,
+								"delay": 0.9,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 100
+							},
+							"gap": 0.3,
+							"mirror": false,
+							"path": "dive",
+							"speed": 105,
+							"x": 0.72
+						},
+						{
+							"at": 12.696,
+							"count": 4,
+							"drift": 38,
+							"enemy": "mine",
+							"gap": 0.5,
+							"path": "dive",
+							"speed": 58,
+							"x": 0.24
+						},
+						{
+							"at": 26.2384,
+							"count": 2,
+							"enemy": "bomber",
+							"fire": {
+								"color": "orange",
+								"count": 12,
+								"delay": 1.2,
+								"interval": 1.6,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 5,
+								"speed": 58
+							},
+							"gap": 0.8,
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 46,
+							"stop_y": 108,
+							"x": 0.74
+						},
+						{
+							"at": 21.16,
+							"count": 1,
+							"enemy": "elite_05",
+							"fire": {
+								"arms": 4,
+								"color": "violet",
+								"delay": 1.1,
+								"interval": 1.5,
+								"pattern": "spiral",
+								"shape": "sword",
+								"shots": 7,
+								"speed": 82,
+								"spin": 10
+							},
+							"fire2": {
+								"color": "gold",
+								"count": 9,
+								"delay": 2.1,
+								"interval": 1.9,
+								"pattern": "arc",
+								"shape": "feather",
+								"shots": 4,
+								"speed": 118,
+								"spread": 96
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 42.32,
+					"name_key": "campaign.wave.7.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "violet",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 96
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "left",
+							"speed": 110,
+							"y": 60
+						},
+						{
+							"at": 3.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "violet",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 96
+							},
+							"gap": 0.3,
+							"path": "sweep",
+							"side": "right",
+							"speed": 110,
+							"y": 100
+						},
+						{
+							"at": 7.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 4,
+								"color": "violet",
+								"delay": 1.2,
+								"interval": 0.17,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 68,
+								"spin": 9
+							},
+							"fire2": {
+								"color": "violet",
+								"count": 3,
+								"delay": 2.4,
+								"interval": 2.4,
+								"pattern": "aimed",
+								"shape": "big",
+								"shots": 999,
+								"speed": 82,
+								"spread": 26
+							},
+							"hold": 22.0,
+							"path": "stop",
+							"speed": 48,
+							"stop_y": 130,
+							"x": 0.5
+						},
+						{
+							"at": 10.0,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "violet",
+								"count": 1,
+								"delay": 0.8,
+								"interval": 2.2,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 2,
+								"speed": 100
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "dive",
+							"speed": 92,
+							"x": 0.12
+						},
+						{
+							"at": 16.0,
+							"enemy": "frigate",
+							"fire": {
+								"alternate": true,
+								"color": "violet",
+								"count": 14,
+								"curve": 28,
+								"delay": 1.0,
+								"interval": 1.4,
+								"pattern": "petal",
+								"shape": "orb",
+								"shots": 8,
+								"speed": 58
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 64,
+							"stop_y": 110,
+							"x": 0.24
+						},
+						{
+							"angle": 84,
+							"at": 24.0,
+							"count": 5,
+							"enemy": "lancer",
+							"fire": {
+								"color": "violet",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 1.0,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 100,
+								"spread": 30
+							},
+							"gap": 0.4,
+							"mirror": true,
+							"path": "curve",
+							"speed": 135,
+							"turn": -38,
+							"turn_at": 0.6,
+							"x": 0.2
+						},
+						{
+							"at": 30.0,
+							"count": 10,
+							"drift": 80,
+							"dx": 0.0,
+							"enemy": "drone",
+							"fire": {
+								"color": "violet",
+								"count": 8,
+								"delay": 0.8,
+								"interval": 9,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 62
+							},
+							"gap": 0.4,
+							"path": "dive",
+							"speed": 92,
+							"x": 0.5
+						},
+						{
+							"at": 24.92,
+							"count": 9,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "violet",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 96
+							},
+							"gap": 0.3,
+							"mirror": true,
+							"path": "sweep",
+							"side": "left",
+							"speed": 110,
+							"x": 0.5,
+							"y": 60
+						},
+						{
+							"at": 13.8,
+							"count": 4,
+							"drift": 38,
+							"enemy": "mine",
+							"gap": 0.5,
+							"path": "dive",
+							"speed": 58,
+							"x": 0.24
+						},
+						{
+							"at": 28.52,
+							"count": 2,
+							"enemy": "bomber",
+							"fire": {
+								"color": "orange",
+								"count": 12,
+								"delay": 1.2,
+								"interval": 1.6,
+								"pattern": "ring",
+								"shape": "orb",
+								"shots": 5,
+								"speed": 58
+							},
+							"gap": 0.8,
+							"hold": 9.0,
+							"path": "stop",
+							"speed": 46,
+							"stop_y": 108,
+							"x": 0.74
+						},
+						{
+							"at": 19.32,
+							"count": 1,
+							"enemy": "elite_17",
+							"fire": {
+								"arms": 5,
+								"color": "violet",
+								"delay": 1.0,
+								"interval": 1.5,
+								"pattern": "spiral",
+								"shape": "scythe",
+								"shots": 8,
+								"speed": 76,
+								"spin": 12
+							},
+							"fire2": {
+								"arms": 4,
+								"color": "pink",
+								"delay": 2.0,
+								"interval": 2.0,
+								"pattern": "cross",
+								"rot_step": 9,
+								"shape": "spear",
+								"shots": 4,
+								"speed": 104
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 46.0,
+					"name_key": "campaign.wave.7.2"
+				}
+			]
+		},
+		{
+			"accent": "#ffd675",
+			"boss": "cao_boss",
+			"bullet_color": "cyan",
+			"bullet_shape": "arrow",
+			"deep": "#140f08",
+			"id": "final",
+			"name": "campaign.final.name",
+			"sub": "campaign.final.subtitle",
+			"troop": "wei_gold",
+			"waves": [
+				{
+					"events": [
+						{
+							"at": 0.9,
+							"count": 6,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 2,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 104,
+								"spread": 18
+							},
+							"gap": 0.24,
+							"mirror": true,
+							"path": "dive",
+							"speed": 120,
+							"x": 0.25
+						},
+						{
+							"angle": 76,
+							"at": 5.0,
+							"count": 5,
+							"enemy": "lancer",
+							"fire": {
+								"color": "gold",
+								"count": 4,
+								"delay": 0.6,
+								"interval": 1.2,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 96,
+								"spread": 34
+							},
+							"gap": 0.36,
+							"mirror": true,
+							"path": "curve",
+							"speed": 134,
+							"turn": -36,
+							"turn_at": 0.7,
+							"x": 0.1
+						},
+						{
+							"at": 10.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "gold",
+								"count": 18,
+								"curve": 30,
+								"delay": 1.0,
+								"interval": 1.15,
+								"pattern": "petal",
+								"shape": "big",
+								"shots": 8,
+								"speed": 62
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 67,
+							"stop_y": 110,
+							"x": 0.5
+						},
+						{
+							"at": 15.0,
+							"count": 8,
+							"dx": 0.1,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 1,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 108
+							},
+							"gap": 0.18,
+							"path": "dive",
+							"speed": 134,
+							"x": 0.15
+						},
+						{
+							"at": 19.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 2,
+								"delay": 0.4,
+								"interval": 0.7,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 5,
+								"speed": 100,
+								"spread": 10
+							},
+							"gap": 0.28,
+							"path": "sweep",
+							"side": "left",
+							"speed": 127,
+							"y": 80
+						},
+						{
+							"at": 24.0,
+							"enemy": "frigate",
+							"fire": {
+								"color": "gold",
+								"count": 20,
+								"delay": 1.0,
+								"interval": 1.25,
+								"pattern": "ring",
+								"rot_step": 9,
+								"shape": "big",
+								"shots": 6,
+								"speed": 60
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 72,
+							"stop_y": 96,
+							"x": 0.24
+						},
+						{
+							"at": 32.0,
+							"count": 10,
+							"drift": 90,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 3,
+								"delay": 0.8,
+								"interval": 9,
+								"pattern": "rain",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 100
+							},
+							"gap": 0.4,
+							"path": "dive",
+							"speed": 108,
+							"x": 0.5
+						},
+						{
+							"at": 22.9064,
+							"count": 8,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 2,
+								"delay": 0.7,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 1,
+								"speed": 104,
+								"spread": 18
+							},
+							"gap": 0.24,
+							"mirror": false,
+							"path": "dive",
+							"speed": 120,
+							"x": 0.75
+						},
+						{
+							"at": 12.696,
+							"count": 3,
+							"enemy": "shield",
+							"fire": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 1.0,
+								"gap": 62,
+								"interval": 1.8,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 4,
+								"speed": 82
+							},
+							"gap": 0.6,
+							"path": "dive",
+							"speed": 52,
+							"x": 0.24
+						},
+						{
+							"at": 26.2384,
+							"count": 1,
+							"enemy": "turret",
+							"fire": {
+								"arms": 3,
+								"color": "violet",
+								"delay": 1.0,
+								"interval": 0.22,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 66,
+								"spin": 8
+							},
+							"gap": 0.35,
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 38,
+							"stop_y": 86,
+							"x": 0.74
+						},
+						{
+							"at": 21.16,
+							"count": 1,
+							"enemy": "elite_01",
+							"fire": {
+								"color": "violet",
+								"count": 11,
+								"delay": 1.0,
+								"interval": 1.4,
+								"pattern": "arc",
+								"shape": "crescent",
+								"shots": 8,
+								"speed": 112,
+								"spread": 110
+							},
+							"fire2": {
+								"arms": 4,
+								"color": "pink",
+								"delay": 2.1,
+								"interval": 1.9,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 5,
+								"speed": 78,
+								"spin": 9
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.28
+						}
+					],
+					"max_time": 42.32,
+					"name_key": "campaign.wave.9.1"
+				},
+				{
+					"events": [
+						{
+							"at": 1.0,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 6,
+								"color": "gold",
+								"delay": 1.0,
+								"interval": 0.16,
+								"pattern": "spiral",
+								"shape": "rice",
+								"shots": 999,
+								"speed": 74,
+								"spin": 12
+							},
+							"fire2": {
+								"color": "gold",
+								"count": 9,
+								"delay": 2.4,
+								"interval": 1.9,
+								"pattern": "arc",
+								"shape": "big",
+								"shots": 999,
+								"speed": 90,
+								"spread": 120
+							},
+							"hold": 26.0,
+							"path": "stop",
+							"speed": 48,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 3.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 106
+							},
+							"gap": 0.26,
+							"path": "sweep",
+							"side": "left",
+							"speed": 134,
+							"y": 190
+						},
+						{
+							"at": 4.0,
+							"count": 7,
+							"enemy": "lancer",
+							"fire": {
+								"angle": 90,
+								"color": "gold",
+								"count": 1,
+								"delay": 0.5,
+								"interval": 0.5,
+								"pattern": "fixed",
+								"shape": "rice",
+								"shots": 6,
+								"speed": 106
+							},
+							"gap": 0.26,
+							"path": "sweep",
+							"side": "right",
+							"speed": 134,
+							"y": 230
+						},
+						{
+							"at": 12.0,
+							"enemy": "frigate",
+							"fire": {
+								"arms": 4,
+								"color": "gold",
+								"delay": 0.8,
+								"interval": 1.1,
+								"pattern": "cross",
+								"rot_step": 9,
+								"shape": "big",
+								"shots": 6,
+								"speed": 88
+							},
+							"hold": 8.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 72,
+							"stop_y": 100,
+							"x": 0.3
+						},
+						{
+							"at": 20.0,
+							"count": 9,
+							"enemy": "drone",
+							"fire": {
+								"color": "gold",
+								"count": 2,
+								"delay": 0.5,
+								"interval": 9,
+								"pattern": "aimed",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 112,
+								"spread": 16
+							},
+							"gap": 0.14,
+							"mirror": true,
+							"path": "dive",
+							"speed": 148,
+							"x": 0.12
+						},
+						{
+							"angle": 90,
+							"at": 27.0,
+							"count": 10,
+							"enemy": "lancer",
+							"fire": {
+								"color": "gold",
+								"count": 3,
+								"delay": 0.4,
+								"interval": 0.9,
+								"pattern": "aimed",
+								"shape": "rice",
+								"shots": 3,
+								"speed": 104,
+								"spread": 26
+							},
+							"gap": 0.2,
+							"path": "curve",
+							"speed": 151,
+							"turn": 46,
+							"turn_at": 0.5,
+							"x": 0.5
+						},
+						{
+							"at": 35.0,
+							"count": 12,
+							"drift": 120,
+							"enemy": "drone",
+							"fire": {
+								"accel": 80,
+								"color": "gold",
+								"count": 8,
+								"delay": 0.6,
+								"interval": 9,
+								"pattern": "bloom",
+								"shape": "orb",
+								"shots": 1,
+								"speed": 46
+							},
+							"gap": 0.3,
+							"path": "dive",
+							"speed": 115,
+							"x": 0.5
+						},
+						{
+							"at": 24.92,
+							"count": 6,
+							"enemy": "carrier",
+							"fire": {
+								"arms": 6,
+								"color": "gold",
+								"delay": 1.0,
+								"interval": 0.16,
+								"pattern": "spiral",
+								"shape": "rice",
+								"shots": 999,
+								"speed": 74,
+								"spin": 12
+							},
+							"fire2": {
+								"color": "gold",
+								"count": 9,
+								"delay": 2.4,
+								"interval": 1.9,
+								"pattern": "arc",
+								"shape": "big",
+								"shots": 999,
+								"speed": 90,
+								"spread": 120
+							},
+							"hold": 26.0,
+							"mirror": true,
+							"path": "stop",
+							"speed": 48,
+							"stop_y": 120,
+							"x": 0.5
+						},
+						{
+							"at": 13.8,
+							"count": 3,
+							"enemy": "shield",
+							"fire": {
+								"color": "cyan",
+								"count": 5,
+								"delay": 1.0,
+								"gap": 62,
+								"interval": 1.8,
+								"pattern": "wall",
+								"shape": "orb",
+								"shots": 4,
+								"speed": 82
+							},
+							"gap": 0.6,
+							"path": "dive",
+							"speed": 52,
+							"x": 0.24
+						},
+						{
+							"at": 28.52,
+							"count": 1,
+							"enemy": "turret",
+							"fire": {
+								"arms": 3,
+								"color": "violet",
+								"delay": 1.0,
+								"interval": 0.22,
+								"pattern": "spiral",
+								"shape": "orb",
+								"shots": 999,
+								"speed": 66,
+								"spin": 8
+							},
+							"gap": 0.35,
+							"hold": 10.0,
+							"path": "stop",
+							"speed": 38,
+							"stop_y": 86,
+							"x": 0.74
+						},
+						{
+							"at": 19.32,
+							"count": 1,
+							"enemy": "elite_08",
+							"fire": {
+								"arms": 5,
+								"color": "jade",
+								"delay": 1.0,
+								"interval": 1.4,
+								"pattern": "spiral",
+								"shape": "serpent",
+								"shots": 8,
+								"speed": 84,
+								"spin": 11
+							},
+							"fire2": {
+								"color": "cyan",
+								"count": 4,
+								"delay": 2.1,
+								"interval": 1.9,
+								"pattern": "rain",
+								"shape": "bolt",
+								"shots": 5,
+								"speed": 112
+							},
+							"hold": 12.0,
+							"path": "stop",
+							"speed": 54.0,
+							"stop_y": 210.0,
+							"x": 0.72
+						}
+					],
+					"max_time": 46.0,
+					"name_key": "campaign.wave.9.2"
+				}
+			]
+		}
+	],
+	"tuning": {
+		"boss_hp_scale": 5.0,
+		"drop_life_rate": 0.01,
+		"drop_power_pity": 70,
+		"drop_power_rate": 0.015,
+		"drop_shield_pity": 70,
+		"drop_shield_rate": 0.015,
+		"drop_wing_pity": 50,
+		"drop_wing_rate": 0.02,
+		"enemy_bullet_speed_scale": 2.0,
+		"enemy_hp_scale": 0.666666666666667,
+		"energy_per_blast_kill": 1.5,
+		"energy_per_kill": 1.2,
+		"graze_radius": 27.0,
+		"hit_radius": 9.0,
+		"magnet_radius": 64.0,
+		"shard_bundle": 10
+	}
+}
