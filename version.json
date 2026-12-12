@@ -1,10 +1,10 @@
 {
-  "latest_version": "9.52",
-  "minimum_version": "9.52",
-  "version_code": 114,
+  "latest_version": "9.53",
+  "minimum_version": "9.53",
+  "version_code": 115,
   "force": true,
   "android_url": "https://play.google.com/store/apps/details?id=com.edison.rayden.xingqionsanguo",
   "desktop_url": "https://play.google.com/store/apps/details?id=com.edison.rayden.xingqionsanguo",
-  "message_zh": "目前版本已停止支援，請更新至 9.52 後繼續遊玩。",
-  "message_en": "This build is no longer supported. Please update to 9.52 to continue."
+  "message_zh": "目前版本已停止支援，請更新至 9.53 後繼續遊玩。",
+  "message_en": "This build is no longer supported. Please update to 9.53 to continue."
 }
