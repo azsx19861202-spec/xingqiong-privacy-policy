@@ -531,7 +531,7 @@
 	},
 	"game_version": "9.53",
 	"note": "遠端內容包：關卡波次／敵人數值／Boss 血量／掉落與難度係數。由 tools/dump_content.gd 產生，可直接手改數字。",
-	"rev": 2026121203,
+	"rev": 2026121204,
 	"schema": 1,
 	"stages": [
 		{
