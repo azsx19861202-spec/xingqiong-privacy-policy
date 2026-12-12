@@ -531,7 +531,7 @@
 	},
 	"game_version": "9.53",
 	"note": "遠端內容包：關卡波次／敵人數值／Boss 血量／掉落與難度係數。由 tools/dump_content.gd 產生，可直接手改數字。",
-	"rev": 2026121202,
+	"rev": 2026121203,
 	"schema": 1,
 	"stages": [
 		{
@@ -5038,6 +5038,7 @@
 		"drop_wing_rate": 0.02,
 		"enemy_bullet_speed_scale": 2.0,
 		"enemy_hp_scale": 0.666666666666667,
+		"enemy_stage_growth": 1.05,
 		"energy_per_blast_kill": 1.5,
 		"energy_per_kill": 1.2,
 		"graze_radius": 27.0,
